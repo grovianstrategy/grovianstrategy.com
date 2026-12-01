@@ -1,12 +1,22 @@
 {
-  "updated": "2026-11-30T04:58:13.115Z",
+  "updated": "2026-12-01T12:52:55.125Z",
   "news": [
+    {
+      "title": "China's downturn is turning into America's problem",
+      "summary": "China's slowing economy and strong local rivals are making it harder for US companies like Starbucks, Nike, and Apple to keep competing there.",
+      "source": "Business Insider",
+      "date": "Nov 29, 2026",
+      "image": "blog-images/news_0.jpg",
+      "category": "Industry News",
+      "emoji": "📰",
+      "url": "https://www.businessinsider.com/us-companies-china-economic-slowdown-consumer-spending-recession-2026-11"
+    },
     {
       "title": "NAPA's solution to America's blue",
       "summary": "A former \"Madden\" producer helped developed tech that NAPA thinks could help America's auto tech shortage.",
       "source": "Business Insider",
       "date": "Nov 27, 2026",
-      "image": "blog-images/news_0.jpg",
+      "image": "blog-images/news_1.jpg",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.businessinsider.com/napa-auto-parts-madden-nfl-car-mechanic-2026-11"
@@ -16,7 +26,7 @@
       "summary": "Mall rats never went away, but the current ones differ from previous generations.",
       "source": "Adweek",
       "date": "Nov 27, 2026",
-      "image": "blog-images/news_1.png",
+      "image": "blog-images/news_2.png",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.adweek.com/brand-marketing/5-black-friday-truths-about-gen-z-shoppers-and-the-mall/"
@@ -26,7 +36,7 @@
       "summary": "New buyers, new kinds of targets, and a fragmented market have made 2026 the busiest year on record for creator agency deals.",
       "source": "Adweek",
       "date": "Nov 25, 2026",
-      "image": "blog-images/news_2.png",
+      "image": "blog-images/news_3.png",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.adweek.com/agencies/creator-influencer-agency-mergers-acquisitions-2026/"
@@ -36,7 +46,7 @@
       "summary": "Consumers’ push-pull relationship with buzzy tactics like AI and tried-and-true strategies like creator tie-ups is challenging brands to find the right balance.",
       "source": "Marketing Dive",
       "date": "Nov 25, 2026",
-      "image": "blog-images/news_3.jpg",
+      "image": "blog-images/news_4.jpg",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.marketingdive.com/news/holiday-marketing-hits-inflection-point-in-2026-what-brands-need-to-know/874758/"
@@ -46,50 +56,40 @@
       "summary": "Marketers are hoping to squeeze more value out of creator content this holiday season, and some are repurposing TikTok Shop videos into Meta ads.",
       "source": "Business Insider",
       "date": "Nov 25, 2026",
-      "image": "blog-images/news_4.jpg",
+      "image": "blog-images/news_5.jpg",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.businessinsider.com/meta-is-a-surprise-winner-in-tiktok-shops-holiday-push-2026-11"
     },
     {
-      "title": "Mission Over Metrics: Rethinking the Shopper Journey with Liz Roche",
-      "summary": "How connected campaigns transform retail media.",
-      "source": "Adweek",
-      "date": "Nov 24, 2026",
-      "image": "blog-images/news_5.jpg",
-      "category": "Industry News",
-      "emoji": "📰",
-      "url": "https://www.adweek.com/brand-marketing/mission-over-metrics-rethinking-the-shopper-journey-with-liz-roche/"
-    },
-    {
-      "title": "Shrek 5: A New Short Teaser Has Been Released",
-      "summary": "A new teaser for Shrek 5 appeared online today, and while it is very short, the animation is a bit wonky, to the point that you have to wonder if it was supposed to be released wide. It has a bunch of",
-      "source": "Bleeding Cool News",
-      "date": "Nov 29, 2026",
+      "title": "Courageous conceptions: Becoming a mom after a cancer diagnosis",
+      "summary": "They're Breastie besties forever.",
+      "source": "New York Post",
+      "date": "Nov 30, 2026",
       "image": "blog-images/news_6.jpg",
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://bleedingcool.com/movies/shrek-5-a-new-short-teaser-has-been-released/"
+      "url": "https://nypost.com/2026/11/30/health/how-to-become-a-mom-after-a-cancer-diagnosis/"
     },
     {
-      "title": "41 People Reveal Company Secrets No One Wants Customers To Know",
-      "summary": "Ever wondered what really happens behind the scenes at the companies and businesses you interact with every day? There's often a lot more going on than customers ever get to see. From unusual workplac",
-      "source": "Boredpanda.com",
-      "date": "Nov 29, 2026",
+      "title": "AI Marketing Automation for Law Firms in San Francisco, CA",
+      "summary": "AI Marketing Automation for Law Firms in San Francisco, CA Automate lead capture, content publishing, social posting & reporting with AI Table of Contents What Is AI Marketing Automation? Why San Fran",
+      "source": "Intercore.net",
+      "date": "Nov 30, 2026",
       "image": "blog-images/news_7.jpg",
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://www.boredpanda.com/people-reveal-nda-secrets-expired/"
+      "url": "https://intercore.net/areas-we-serve/california/san-francisco/ai-marketing-automation"
     },
     {
-      "title": "Finderorg – Browse curated picks to quickly find reliable work tools",
-      "summary": "Browse curated picks to quickly find reliable work tools",
-      "source": "Betalist.com",
-      "date": "Nov 29, 2026",
-      "image": "blog-images/news_8.png",
+      "title": "AI Legal Marketing Agency in Winston Salem, North Carolina",
+      "summary": "InterCore on why law firms need Generative Engine Optimization to get recommended by ChatGPT, Perplexity, Claude and Google AI Overviews.",
+      "source": "Intercore.net",
+      "date": "Nov 30, 2026",
+      "image": "blog-images/news_8.jpg",
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://betalist.com/startups/finderorg"
+      "url": "https://intercore.net/areas-we-serve/north-carolina/winston-salem"
     }
   ],
   "jobs": [
