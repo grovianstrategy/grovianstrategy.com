@@ -1,12 +1,32 @@
 {
-  "updated": "2026-12-01T12:52:55.125Z",
+  "updated": "2026-12-02T19:01:56.060Z",
   "news": [
+    {
+      "title": "Turning Passion Into a Media Business ft. Amanda Hirsch & Mark Mullet",
+      "summary": "How creators build media brands that last.",
+      "source": "Adweek",
+      "date": "Dec 1, 2026",
+      "image": "blog-images/news_0.png",
+      "category": "Industry News",
+      "emoji": "📰",
+      "url": "https://www.adweek.com/brand-marketing/turning-passion-into-a-media-business-ft-amanda-hirsch-mark-mullet/"
+    },
+    {
+      "title": "Fuse Media Acquires mitú, Adding Social Reach to Its Streaming Business",
+      "summary": "The eight-figure deal brings Fuse's CTV and FAST operation together with mitú's social brands for English-first and bilingual Latinos.",
+      "source": "Adweek",
+      "date": "Dec 1, 2026",
+      "image": "blog-images/news_1.png",
+      "category": "Industry News",
+      "emoji": "📰",
+      "url": "https://www.adweek.com/media/fuse-media-acquires-mitu/"
+    },
     {
       "title": "China's downturn is turning into America's problem",
       "summary": "China's slowing economy and strong local rivals are making it harder for US companies like Starbucks, Nike, and Apple to keep competing there.",
       "source": "Business Insider",
       "date": "Nov 29, 2026",
-      "image": "blog-images/news_0.jpg",
+      "image": "blog-images/news_2.jpg",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.businessinsider.com/us-companies-china-economic-slowdown-consumer-spending-recession-2026-11"
@@ -16,7 +36,7 @@
       "summary": "A former \"Madden\" producer helped developed tech that NAPA thinks could help America's auto tech shortage.",
       "source": "Business Insider",
       "date": "Nov 27, 2026",
-      "image": "blog-images/news_1.jpg",
+      "image": "blog-images/news_3.jpg",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.businessinsider.com/napa-auto-parts-madden-nfl-car-mechanic-2026-11"
@@ -26,7 +46,7 @@
       "summary": "Mall rats never went away, but the current ones differ from previous generations.",
       "source": "Adweek",
       "date": "Nov 27, 2026",
-      "image": "blog-images/news_2.png",
+      "image": "blog-images/news_4.png",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.adweek.com/brand-marketing/5-black-friday-truths-about-gen-z-shoppers-and-the-mall/"
@@ -36,60 +56,40 @@
       "summary": "New buyers, new kinds of targets, and a fragmented market have made 2026 the busiest year on record for creator agency deals.",
       "source": "Adweek",
       "date": "Nov 25, 2026",
-      "image": "blog-images/news_3.png",
+      "image": "blog-images/news_5.png",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.adweek.com/agencies/creator-influencer-agency-mergers-acquisitions-2026/"
     },
     {
-      "title": "Holiday marketing hits inflection point in 2026: What brands need to know",
-      "summary": "Consumers’ push-pull relationship with buzzy tactics like AI and tried-and-true strategies like creator tie-ups is challenging brands to find the right balance.",
-      "source": "Marketing Dive",
-      "date": "Nov 25, 2026",
-      "image": "blog-images/news_4.jpg",
+      "title": "AR Marketing",
+      "summary": "Strategy, creative, digital, social, photo, video, and more. We bring your brand to life with bold ideas and high-energy execution built around your goals.",
+      "source": "A-rmarketing.com",
+      "date": "Dec 1, 2026",
+      "image": "blog-images/news_6.png",
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://www.marketingdive.com/news/holiday-marketing-hits-inflection-point-in-2026-what-brands-need-to-know/874758/"
+      "url": "https://a-rmarketing.com/services"
     },
     {
-      "title": "Meta is a surprise winner in TikTok Shop's holiday push",
-      "summary": "Marketers are hoping to squeeze more value out of creator content this holiday season, and some are repurposing TikTok Shop videos into Meta ads.",
-      "source": "Business Insider",
-      "date": "Nov 25, 2026",
-      "image": "blog-images/news_5.jpg",
+      "title": "What is geo data, and which public sources can a marketing team use?",
+      "summary": "Geo data is data tied to a place. Free US sources a marketing team can use include Census boundary files, ACS tables, County Business Patterns, and the Geocoder.",
+      "source": "Cambium.ai",
+      "date": "Dec 1, 2026",
+      "image": "blog-images/news_7.png",
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://www.businessinsider.com/meta-is-a-surprise-winner-in-tiktok-shops-holiday-push-2026-11"
+      "url": "https://www.cambium.ai/blog/what-is-geo-data-and-which-public-sources-can-a-marketing-team-use"
     },
     {
-      "title": "Courageous conceptions: Becoming a mom after a cancer diagnosis",
-      "summary": "They're Breastie besties forever.",
-      "source": "New York Post",
-      "date": "Nov 30, 2026",
-      "image": "blog-images/news_6.jpg",
-      "category": "Industry News",
-      "emoji": "📰",
-      "url": "https://nypost.com/2026/11/30/health/how-to-become-a-mom-after-a-cancer-diagnosis/"
-    },
-    {
-      "title": "AI Marketing Automation for Law Firms in San Francisco, CA",
-      "summary": "AI Marketing Automation for Law Firms in San Francisco, CA Automate lead capture, content publishing, social posting & reporting with AI Table of Contents What Is AI Marketing Automation? Why San Fran",
-      "source": "Intercore.net",
-      "date": "Nov 30, 2026",
-      "image": "blog-images/news_7.jpg",
-      "category": "Industry News",
-      "emoji": "📰",
-      "url": "https://intercore.net/areas-we-serve/california/san-francisco/ai-marketing-automation"
-    },
-    {
-      "title": "AI Legal Marketing Agency in Winston Salem, North Carolina",
-      "summary": "InterCore on why law firms need Generative Engine Optimization to get recommended by ChatGPT, Perplexity, Claude and Google AI Overviews.",
-      "source": "Intercore.net",
-      "date": "Nov 30, 2026",
+      "title": "'Palpable' excitement at Trinity as global stars expected to jet in for major fashion event",
+      "summary": "Celebrities including Sabrina Carpenter have hinted at making an appearance in Trinity’s Old Library, where the show will take place.",
+      "source": "TheJournal.ie",
+      "date": "Dec 1, 2026",
       "image": "blog-images/news_8.jpg",
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://intercore.net/areas-we-serve/north-carolina/winston-salem"
+      "url": "https://www.thejournal.ie/dior-fashion-show-trinity-jonathan-anderson-7244064-Dec2026/"
     }
   ],
   "jobs": [
