@@ -1,12 +1,52 @@
 {
-  "updated": "2026-12-02T19:01:56.060Z",
+  "updated": "2026-12-03T22:43:47.642Z",
   "news": [
+    {
+      "title": "Microsoft just named a PepsiCo executive as its new chief spokesperson. Read the memo.",
+      "summary": "Microsoft hired Chris Manzini, previously head of communications at PepsiCo, as its spokesperson.",
+      "source": "Business Insider",
+      "date": "Dec 2, 2026",
+      "image": "blog-images/news_0.jpg",
+      "category": "Industry News",
+      "emoji": "📰",
+      "url": "https://www.businessinsider.com/microsoft-names-pepsico-executive-as-new-spokesperson-read-the-memo-2026-12"
+    },
+    {
+      "title": "Carlsberg is using eye",
+      "summary": "The Danish brewer created a new marketing system based on a 2.5-year research project that used eye-tracking data to measure ad engagement.",
+      "source": "Business Insider",
+      "date": "Dec 2, 2026",
+      "image": "blog-images/news_1.jpg",
+      "category": "Industry News",
+      "emoji": "📰",
+      "url": "https://www.businessinsider.com/carlsberg-reshapes-ad-buying-strategy-around-attention-2026-12"
+    },
+    {
+      "title": "Inside the 900-Person, Year",
+      "summary": "Spotify's leaders talk about how the company reinvents Wrapped every year.",
+      "source": "Adweek",
+      "date": "Dec 2, 2026",
+      "image": "blog-images/news_2.png",
+      "category": "Industry News",
+      "emoji": "📰",
+      "url": "https://www.adweek.com/creativity/inside-the-900-person-year-round-effort-to-top-spotify-wrapped-again/"
+    },
+    {
+      "title": "Paytm founder Sharma hails Buffett as teacher of capitalism",
+      "summary": "Vijay Shekhar Sharma recalls Berkshire’s $300 million investment in 2018 that boosted the fintech firm’s profile",
+      "source": "Bloomberg",
+      "date": "Dec 2, 2026",
+      "image": "blog-images/news_3.jpg",
+      "category": "Industry News",
+      "emoji": "📰",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/paytm-founder-sharma-hails-buffett-as-teacher-of-capitalism"
+    },
     {
       "title": "Turning Passion Into a Media Business ft. Amanda Hirsch & Mark Mullet",
       "summary": "How creators build media brands that last.",
       "source": "Adweek",
       "date": "Dec 1, 2026",
-      "image": "blog-images/news_0.png",
+      "image": "blog-images/news_4.png",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.adweek.com/brand-marketing/turning-passion-into-a-media-business-ft-amanda-hirsch-mark-mullet/"
@@ -16,80 +56,40 @@
       "summary": "The eight-figure deal brings Fuse's CTV and FAST operation together with mitú's social brands for English-first and bilingual Latinos.",
       "source": "Adweek",
       "date": "Dec 1, 2026",
-      "image": "blog-images/news_1.png",
+      "image": "blog-images/news_5.png",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.adweek.com/media/fuse-media-acquires-mitu/"
     },
     {
-      "title": "China's downturn is turning into America's problem",
-      "summary": "China's slowing economy and strong local rivals are making it harder for US companies like Starbucks, Nike, and Apple to keep competing there.",
-      "source": "Business Insider",
-      "date": "Nov 29, 2026",
-      "image": "blog-images/news_2.jpg",
+      "title": "Tom Elliott backs Jess Wilson's decision to remove Indigenous flag from media briefings",
+      "summary": "Newly elected Premier Jess Wilson has drawn mixed reactions for removing the Indigenous flag from her media briefings. 3AW Mornings host Tom Elliott supports Wilson’s decision. “I have never liked the",
+      "source": "3AW",
+      "date": "Dec 2, 2026",
+      "image": "blog-images/news_6.jpg",
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://www.businessinsider.com/us-companies-china-economic-slowdown-consumer-spending-recession-2026-11"
+      "url": "https://www.3aw.com.au/tom-elliott-backs-jess-wilsons-decision-to-remove-indigenous-flag-from-media-briefings/"
     },
     {
-      "title": "NAPA's solution to America's blue",
-      "summary": "A former \"Madden\" producer helped developed tech that NAPA thinks could help America's auto tech shortage.",
-      "source": "Business Insider",
-      "date": "Nov 27, 2026",
-      "image": "blog-images/news_3.jpg",
+      "title": "Dead cat bounce or margin masterclass? Inside Temple & Webster's 30% monthly surge",
+      "summary": "A 30% monthly surge usually means you missed the boat, unless the stock is still down nearly 50% this year and just getting its operational groove back.\nThe post Dead cat bounce or margin masterclass?",
+      "source": "Motley Fool Australia",
+      "date": "Dec 2, 2026",
+      "image": "blog-images/news_7.jpg",
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://www.businessinsider.com/napa-auto-parts-madden-nfl-car-mechanic-2026-11"
+      "url": "https://www.fool.com.au/2026/12/03/dead-cat-bounce-or-margin-masterclass-inside-temple-websters-30-monthly-surge/"
     },
     {
-      "title": "5 Black Friday Truths About Gen Z Shoppers and the Mall",
-      "summary": "Mall rats never went away, but the current ones differ from previous generations.",
-      "source": "Adweek",
-      "date": "Nov 27, 2026",
-      "image": "blog-images/news_4.png",
-      "category": "Industry News",
-      "emoji": "📰",
-      "url": "https://www.adweek.com/brand-marketing/5-black-friday-truths-about-gen-z-shoppers-and-the-mall/"
-    },
-    {
-      "title": "Want to Sell an Agency? Launch a Creator Marketing Firm",
-      "summary": "New buyers, new kinds of targets, and a fragmented market have made 2026 the busiest year on record for creator agency deals.",
-      "source": "Adweek",
-      "date": "Nov 25, 2026",
-      "image": "blog-images/news_5.png",
-      "category": "Industry News",
-      "emoji": "📰",
-      "url": "https://www.adweek.com/agencies/creator-influencer-agency-mergers-acquisitions-2026/"
-    },
-    {
-      "title": "AR Marketing",
-      "summary": "Strategy, creative, digital, social, photo, video, and more. We bring your brand to life with bold ideas and high-energy execution built around your goals.",
-      "source": "A-rmarketing.com",
-      "date": "Dec 1, 2026",
-      "image": "blog-images/news_6.png",
-      "category": "Industry News",
-      "emoji": "📰",
-      "url": "https://a-rmarketing.com/services"
-    },
-    {
-      "title": "What is geo data, and which public sources can a marketing team use?",
-      "summary": "Geo data is data tied to a place. Free US sources a marketing team can use include Census boundary files, ACS tables, County Business Patterns, and the Geocoder.",
-      "source": "Cambium.ai",
-      "date": "Dec 1, 2026",
-      "image": "blog-images/news_7.png",
-      "category": "Industry News",
-      "emoji": "📰",
-      "url": "https://www.cambium.ai/blog/what-is-geo-data-and-which-public-sources-can-a-marketing-team-use"
-    },
-    {
-      "title": "'Palpable' excitement at Trinity as global stars expected to jet in for major fashion event",
-      "summary": "Celebrities including Sabrina Carpenter have hinted at making an appearance in Trinity’s Old Library, where the show will take place.",
-      "source": "TheJournal.ie",
-      "date": "Dec 1, 2026",
+      "title": "Why assault weapons are so hard to ban",
+      "summary": "This story appeared in Today, Explained, a daily newsletter that helps you understand the most compelling news and stories of the day. Subscribe here. Lawyers descended on the Supreme Court this morni",
+      "source": "Vox",
+      "date": "Dec 2, 2026",
       "image": "blog-images/news_8.jpg",
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://www.thejournal.ie/dior-fashion-show-trinity-jonathan-anderson-7244064-Dec2026/"
+      "url": "https://www.vox.com/today-explained-newsletter/512811/ar-15-ban-supreme-court"
     }
   ],
   "jobs": [
