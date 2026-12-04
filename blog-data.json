@@ -1,12 +1,32 @@
 {
-  "updated": "2026-12-03T22:43:47.642Z",
+  "updated": "2026-12-04T11:57:29.103Z",
   "news": [
+    {
+      "title": "The Business of Growing Independent Agencies: 3 Leaders Share Their Strategies",
+      "summary": "The new rules of agency growth and how to build for the next stage.",
+      "source": "Adweek",
+      "date": "Dec 3, 2026",
+      "image": "blog-images/news_0.jpg",
+      "category": "Industry News",
+      "emoji": "📰",
+      "url": "https://www.adweek.com/brand-marketing/the-business-of-growing-independent-agencies-3-leaders-share-their-strategies/"
+    },
+    {
+      "title": "Soon, No Two People Will See the Same Website",
+      "summary": "This story was originally published in On Background with Mark Stenberg, a free weekly newsletter that explores the key themes shaping the media industry. You can sign up for it here.Two […]",
+      "source": "Adweek",
+      "date": "Dec 3, 2026",
+      "image": "blog-images/news_1.png",
+      "category": "Industry News",
+      "emoji": "📰",
+      "url": "https://www.adweek.com/media/soon-no-two-people-will-see-the-same-website/"
+    },
     {
       "title": "Microsoft just named a PepsiCo executive as its new chief spokesperson. Read the memo.",
       "summary": "Microsoft hired Chris Manzini, previously head of communications at PepsiCo, as its spokesperson.",
       "source": "Business Insider",
       "date": "Dec 2, 2026",
-      "image": "blog-images/news_0.jpg",
+      "image": "blog-images/news_2.jpg",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.businessinsider.com/microsoft-names-pepsico-executive-as-new-spokesperson-read-the-memo-2026-12"
@@ -16,7 +36,7 @@
       "summary": "The Danish brewer created a new marketing system based on a 2.5-year research project that used eye-tracking data to measure ad engagement.",
       "source": "Business Insider",
       "date": "Dec 2, 2026",
-      "image": "blog-images/news_1.jpg",
+      "image": "blog-images/news_3.jpg",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.businessinsider.com/carlsberg-reshapes-ad-buying-strategy-around-attention-2026-12"
@@ -26,7 +46,7 @@
       "summary": "Spotify's leaders talk about how the company reinvents Wrapped every year.",
       "source": "Adweek",
       "date": "Dec 2, 2026",
-      "image": "blog-images/news_2.png",
+      "image": "blog-images/news_4.png",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.adweek.com/creativity/inside-the-900-person-year-round-effort-to-top-spotify-wrapped-again/"
@@ -36,60 +56,40 @@
       "summary": "Vijay Shekhar Sharma recalls Berkshire’s $300 million investment in 2018 that boosted the fintech firm’s profile",
       "source": "Bloomberg",
       "date": "Dec 2, 2026",
-      "image": "blog-images/news_3.jpg",
+      "image": "blog-images/news_5.jpg",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.bloomberg.com/news/articles/2026-12-02/paytm-founder-sharma-hails-buffett-as-teacher-of-capitalism"
     },
     {
-      "title": "Turning Passion Into a Media Business ft. Amanda Hirsch & Mark Mullet",
-      "summary": "How creators build media brands that last.",
-      "source": "Adweek",
-      "date": "Dec 1, 2026",
-      "image": "blog-images/news_4.png",
-      "category": "Industry News",
-      "emoji": "📰",
-      "url": "https://www.adweek.com/brand-marketing/turning-passion-into-a-media-business-ft-amanda-hirsch-mark-mullet/"
-    },
-    {
-      "title": "Fuse Media Acquires mitú, Adding Social Reach to Its Streaming Business",
-      "summary": "The eight-figure deal brings Fuse's CTV and FAST operation together with mitú's social brands for English-first and bilingual Latinos.",
-      "source": "Adweek",
-      "date": "Dec 1, 2026",
-      "image": "blog-images/news_5.png",
-      "category": "Industry News",
-      "emoji": "📰",
-      "url": "https://www.adweek.com/media/fuse-media-acquires-mitu/"
-    },
-    {
-      "title": "Tom Elliott backs Jess Wilson's decision to remove Indigenous flag from media briefings",
-      "summary": "Newly elected Premier Jess Wilson has drawn mixed reactions for removing the Indigenous flag from her media briefings. 3AW Mornings host Tom Elliott supports Wilson’s decision. “I have never liked the",
-      "source": "3AW",
-      "date": "Dec 2, 2026",
+      "title": "7 sexy, scary and cybernetic highlights from Art Basel Miami Beach 2026",
+      "summary": "This year’s iteration of the US art fair offers up robot swarms, erotic 70s photography by Peter Berlin, Jon Rafman’s Google Street View photography and much more",
+      "source": "Dazed",
+      "date": "Dec 3, 2026",
       "image": "blog-images/news_6.jpg",
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://www.3aw.com.au/tom-elliott-backs-jess-wilsons-decision-to-remove-indigenous-flag-from-media-briefings/"
+      "url": "https://www.dazeddigital.com/art-photography/article/71460/1/7-sexy-scary-and-cybernetic-highlights-from-art-basel-miami-beach-2026"
     },
     {
-      "title": "Dead cat bounce or margin masterclass? Inside Temple & Webster's 30% monthly surge",
-      "summary": "A 30% monthly surge usually means you missed the boat, unless the stock is still down nearly 50% this year and just getting its operational groove back.\nThe post Dead cat bounce or margin masterclass?",
-      "source": "Motley Fool Australia",
-      "date": "Dec 2, 2026",
+      "title": "Puma ropes in Vaibhav Sooryavanshi as brand ambassador in multi",
+      "summary": "Sooryavanshi to work closely with the brand and connect with fellow icons, affiliates and legends across sporting disciplines, including Neymar Jr, Armand Duplantis, Charles Leclerc, Usain Bolt and PV",
+      "source": "BusinessLine",
+      "date": "Dec 3, 2026",
       "image": "blog-images/news_7.jpg",
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://www.fool.com.au/2026/12/03/dead-cat-bounce-or-margin-masterclass-inside-temple-websters-30-monthly-surge/"
+      "url": "https://www.thehindubusinessline.com/companies/puma-ropes-in-vaibhav-sooryavanshi-as-brand-ambassador-in-multi-year-deal/article71772804.ece"
     },
     {
-      "title": "Why assault weapons are so hard to ban",
-      "summary": "This story appeared in Today, Explained, a daily newsletter that helps you understand the most compelling news and stories of the day. Subscribe here. Lawyers descended on the Supreme Court this morni",
-      "source": "Vox",
-      "date": "Dec 2, 2026",
-      "image": "blog-images/news_8.jpg",
+      "title": "Why ‘Know Me, Show Me’ Is Thorne’s Brand Rule ft. Mary Beech",
+      "summary": "Stop spending good effort on mediocre things.",
+      "source": "Adweek",
+      "date": "Dec 3, 2026",
+      "image": "blog-images/news_8.png",
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://www.vox.com/today-explained-newsletter/512811/ar-15-ban-supreme-court"
+      "url": "https://www.adweek.com/brand-marketing/why-know-me-show-me-is-thornes-brand-rule-ft-mary-beech/"
     }
   ],
   "jobs": [
