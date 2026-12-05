@@ -1,12 +1,22 @@
 {
-  "updated": "2026-12-04T11:57:29.103Z",
+  "updated": "2026-12-05T05:04:35.574Z",
   "news": [
+    {
+      "title": "Forget B2B: AI Marketing Startups Are Building for B2A",
+      "summary": "Over two days in San Francisco, AI marketing startups made their case that the future belongs to brands that can talk to agents, agencies that bring judgment, and anyone who owns the context.",
+      "source": "Adweek",
+      "date": "Dec 3, 2026",
+      "image": "blog-images/news_0.png",
+      "category": "Industry News",
+      "emoji": "📰",
+      "url": "https://www.adweek.com/media/forget-b2b-ai-marketing-startups-are-building-for-b2a/"
+    },
     {
       "title": "The Business of Growing Independent Agencies: 3 Leaders Share Their Strategies",
       "summary": "The new rules of agency growth and how to build for the next stage.",
       "source": "Adweek",
       "date": "Dec 3, 2026",
-      "image": "blog-images/news_0.jpg",
+      "image": "blog-images/news_1.jpg",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.adweek.com/brand-marketing/the-business-of-growing-independent-agencies-3-leaders-share-their-strategies/"
@@ -16,7 +26,7 @@
       "summary": "This story was originally published in On Background with Mark Stenberg, a free weekly newsletter that explores the key themes shaping the media industry. You can sign up for it here.Two […]",
       "source": "Adweek",
       "date": "Dec 3, 2026",
-      "image": "blog-images/news_1.png",
+      "image": "blog-images/news_2.png",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.adweek.com/media/soon-no-two-people-will-see-the-same-website/"
@@ -26,7 +36,7 @@
       "summary": "Microsoft hired Chris Manzini, previously head of communications at PepsiCo, as its spokesperson.",
       "source": "Business Insider",
       "date": "Dec 2, 2026",
-      "image": "blog-images/news_2.jpg",
+      "image": "blog-images/news_3.jpg",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.businessinsider.com/microsoft-names-pepsico-executive-as-new-spokesperson-read-the-memo-2026-12"
@@ -36,7 +46,7 @@
       "summary": "The Danish brewer created a new marketing system based on a 2.5-year research project that used eye-tracking data to measure ad engagement.",
       "source": "Business Insider",
       "date": "Dec 2, 2026",
-      "image": "blog-images/news_3.jpg",
+      "image": "blog-images/news_4.jpg",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.businessinsider.com/carlsberg-reshapes-ad-buying-strategy-around-attention-2026-12"
@@ -46,50 +56,40 @@
       "summary": "Spotify's leaders talk about how the company reinvents Wrapped every year.",
       "source": "Adweek",
       "date": "Dec 2, 2026",
-      "image": "blog-images/news_4.png",
+      "image": "blog-images/news_5.png",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.adweek.com/creativity/inside-the-900-person-year-round-effort-to-top-spotify-wrapped-again/"
     },
     {
-      "title": "Paytm founder Sharma hails Buffett as teacher of capitalism",
-      "summary": "Vijay Shekhar Sharma recalls Berkshire’s $300 million investment in 2018 that boosted the fintech firm’s profile",
-      "source": "Bloomberg",
-      "date": "Dec 2, 2026",
-      "image": "blog-images/news_5.jpg",
-      "category": "Industry News",
-      "emoji": "📰",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-02/paytm-founder-sharma-hails-buffett-as-teacher-of-capitalism"
-    },
-    {
-      "title": "7 sexy, scary and cybernetic highlights from Art Basel Miami Beach 2026",
-      "summary": "This year’s iteration of the US art fair offers up robot swarms, erotic 70s photography by Peter Berlin, Jon Rafman’s Google Street View photography and much more",
-      "source": "Dazed",
-      "date": "Dec 3, 2026",
+      "title": "Future of Marketing Briefing: Brands are using Christmas to pilot microdramas",
+      "summary": "This Future of Marketing Briefing covers the latest in marketing for Digiday+ members and is distributed over email every Friday at 10 a.m. ET. More from the series →\nChristmas advertising has belonge",
+      "source": "Biztoc.com",
+      "date": "Dec 4, 2026",
       "image": "blog-images/news_6.jpg",
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://www.dazeddigital.com/art-photography/article/71460/1/7-sexy-scary-and-cybernetic-highlights-from-art-basel-miami-beach-2026"
+      "url": "https://biztoc.com/x/6b7a4a2fa1212eab"
     },
     {
-      "title": "Puma ropes in Vaibhav Sooryavanshi as brand ambassador in multi",
-      "summary": "Sooryavanshi to work closely with the brand and connect with fellow icons, affiliates and legends across sporting disciplines, including Neymar Jr, Armand Duplantis, Charles Leclerc, Usain Bolt and PV",
-      "source": "BusinessLine",
-      "date": "Dec 3, 2026",
+      "title": "Stagwell Buys Future’s B2B Biz; AI Brings New Challenges To Attribution",
+      "summary": "Stagwell's latest B2B acquisition; the impact of AI discovery on attribution; and brands are advertising on TV earlier in the marketing trajectory.\nThe post Stagwell Buys Future’s B2B Biz; AI Brings N",
+      "source": "AdExchanger",
+      "date": "Dec 4, 2026",
       "image": "blog-images/news_7.jpg",
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://www.thehindubusinessline.com/companies/puma-ropes-in-vaibhav-sooryavanshi-as-brand-ambassador-in-multi-year-deal/article71772804.ece"
+      "url": "https://www.adexchanger.com/daily-news-roundup/friday-04122026/"
     },
     {
-      "title": "Why ‘Know Me, Show Me’ Is Thorne’s Brand Rule ft. Mary Beech",
-      "summary": "Stop spending good effort on mediocre things.",
-      "source": "Adweek",
-      "date": "Dec 3, 2026",
-      "image": "blog-images/news_8.png",
+      "title": "What 2026’s holiday campaigns reveal about the future of creator marketing",
+      "summary": "How brands are the creator marketing holiday season signals broader changes coming in the creator economy next year.",
+      "source": "Digiday",
+      "date": "Dec 4, 2026",
+      "image": "blog-images/news_8.jpg",
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://www.adweek.com/brand-marketing/why-know-me-show-me-is-thornes-brand-rule-ft-mary-beech/"
+      "url": "https://digiday.com/media/what-2026s-holiday-campaigns-reveal-about-the-future-of-creator-marketing/"
     }
   ],
   "jobs": [
