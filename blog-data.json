@@ -1,12 +1,22 @@
 {
-  "updated": "2026-12-05T05:04:35.574Z",
+  "updated": "2026-12-06T04:44:32.079Z",
   "news": [
+    {
+      "title": "'Effort' is the new buzzword in influencer marketing",
+      "summary": "Creators and brands are upping the quality of their ads in a new marketing strategy defined by greater effort (effortmaxxing) and high production.",
+      "source": "Business Insider",
+      "date": "Dec 4, 2026",
+      "image": "blog-images/news_0.jpg",
+      "category": "Industry News",
+      "emoji": "📰",
+      "url": "https://www.businessinsider.com/effort-is-the-new-buzzword-in-influencer-marketing-2026-12"
+    },
     {
       "title": "Forget B2B: AI Marketing Startups Are Building for B2A",
       "summary": "Over two days in San Francisco, AI marketing startups made their case that the future belongs to brands that can talk to agents, agencies that bring judgment, and anyone who owns the context.",
       "source": "Adweek",
       "date": "Dec 3, 2026",
-      "image": "blog-images/news_0.png",
+      "image": "blog-images/news_1.png",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.adweek.com/media/forget-b2b-ai-marketing-startups-are-building-for-b2a/"
@@ -16,7 +26,7 @@
       "summary": "The new rules of agency growth and how to build for the next stage.",
       "source": "Adweek",
       "date": "Dec 3, 2026",
-      "image": "blog-images/news_1.jpg",
+      "image": "blog-images/news_2.jpg",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.adweek.com/brand-marketing/the-business-of-growing-independent-agencies-3-leaders-share-their-strategies/"
@@ -26,7 +36,7 @@
       "summary": "This story was originally published in On Background with Mark Stenberg, a free weekly newsletter that explores the key themes shaping the media industry. You can sign up for it here.Two […]",
       "source": "Adweek",
       "date": "Dec 3, 2026",
-      "image": "blog-images/news_2.png",
+      "image": "blog-images/news_3.png",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.adweek.com/media/soon-no-two-people-will-see-the-same-website/"
@@ -36,7 +46,7 @@
       "summary": "Microsoft hired Chris Manzini, previously head of communications at PepsiCo, as its spokesperson.",
       "source": "Business Insider",
       "date": "Dec 2, 2026",
-      "image": "blog-images/news_3.jpg",
+      "image": "blog-images/news_4.jpg",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.businessinsider.com/microsoft-names-pepsico-executive-as-new-spokesperson-read-the-memo-2026-12"
@@ -46,50 +56,40 @@
       "summary": "The Danish brewer created a new marketing system based on a 2.5-year research project that used eye-tracking data to measure ad engagement.",
       "source": "Business Insider",
       "date": "Dec 2, 2026",
-      "image": "blog-images/news_4.jpg",
+      "image": "blog-images/news_5.jpg",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.businessinsider.com/carlsberg-reshapes-ad-buying-strategy-around-attention-2026-12"
     },
     {
-      "title": "Inside the 900-Person, Year",
-      "summary": "Spotify's leaders talk about how the company reinvents Wrapped every year.",
-      "source": "Adweek",
-      "date": "Dec 2, 2026",
-      "image": "blog-images/news_5.png",
-      "category": "Industry News",
-      "emoji": "📰",
-      "url": "https://www.adweek.com/creativity/inside-the-900-person-year-round-effort-to-top-spotify-wrapped-again/"
-    },
-    {
-      "title": "Future of Marketing Briefing: Brands are using Christmas to pilot microdramas",
-      "summary": "This Future of Marketing Briefing covers the latest in marketing for Digiday+ members and is distributed over email every Friday at 10 a.m. ET. More from the series →\nChristmas advertising has belonge",
-      "source": "Biztoc.com",
-      "date": "Dec 4, 2026",
+      "title": "Game Informer Wants to Buy Back Its Huge Gaming Vault From GameStop",
+      "summary": "Editors say it should be preserved 'as a museum of video game history.'\nUPDATE 4:30 p.m. ET: The eBay listing for the vault has been removed for an unspecified \"policy violation,\" according to Bloombe",
+      "source": "PCMag.com",
+      "date": "Dec 5, 2026",
       "image": "blog-images/news_6.jpg",
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://biztoc.com/x/6b7a4a2fa1212eab"
+      "url": "https://me.pcmag.com/en/gaming-systems/38766/game-informer-wants-to-buy-back-its-huge-gaming-vault-from-gamestop"
     },
     {
-      "title": "Stagwell Buys Future’s B2B Biz; AI Brings New Challenges To Attribution",
-      "summary": "Stagwell's latest B2B acquisition; the impact of AI discovery on attribution; and brands are advertising on TV earlier in the marketing trajectory.\nThe post Stagwell Buys Future’s B2B Biz; AI Brings N",
-      "source": "AdExchanger",
-      "date": "Dec 4, 2026",
-      "image": "blog-images/news_7.jpg",
+      "title": "Law Firm PPC Marketing",
+      "summary": "Law firm ppc marketing means paying for ads that appear when people search for terms such as \"car accident lawyer\" or \"medical malpractice attorney\", and paying only when someone clicks. It works when",
+      "source": "Linkedin.com",
+      "date": "Dec 5, 2026",
+      "image": "blog-images/news_7.png",
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://www.adexchanger.com/daily-news-roundup/friday-04122026/"
+      "url": "https://www.linkedin.com/pulse/law-firm-ppc-marketing-richard-roy-qwcgc"
     },
     {
-      "title": "What 2026’s holiday campaigns reveal about the future of creator marketing",
-      "summary": "How brands are the creator marketing holiday season signals broader changes coming in the creator economy next year.",
-      "source": "Digiday",
-      "date": "Dec 4, 2026",
+      "title": "Nepal, China sign four agreements to boost trade and investment",
+      "summary": "Kathmandu, Dec 5: Nepal and China have signed four agreements to strengthen trade, investment and business cooperation, with discussions focusing on expanding bilateral commerce and bringing Chinese i",
+      "source": "Peoplesreview.com.np",
+      "date": "Dec 5, 2026",
       "image": "blog-images/news_8.jpg",
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://digiday.com/media/what-2026s-holiday-campaigns-reveal-about-the-future-of-creator-marketing/"
+      "url": "https://peoplesreview.com.np/2026/12/05/nepal-china-sign-four-agreements-to-boost-trade-and-investment/"
     }
   ],
   "jobs": [
