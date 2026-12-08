@@ -1,12 +1,22 @@
 {
-  "updated": "2026-12-07T05:03:07.434Z",
+  "updated": "2026-12-08T08:56:25.075Z",
   "news": [
+    {
+      "title": "Bending Spoons CEO Luca Ferrari shares his 2 best investments — and his biggest failure",
+      "summary": "Bending Spoons CEO Luca Ferrari says he took valuable lessons from the failure of his first startup that shaped his new company's strategy.",
+      "source": "Business Insider",
+      "date": "Dec 6, 2026",
+      "image": "blog-images/news_0.jpg",
+      "category": "Industry News",
+      "emoji": "📰",
+      "url": "https://www.businessinsider.com/bending-spoons-luca-ferrari-hits-misses-millions-best-worst-investments-2026-12"
+    },
     {
       "title": "'Effort' is the new buzzword in influencer marketing",
       "summary": "Creators and brands are upping the quality of their ads in a new marketing strategy defined by greater effort (effortmaxxing) and high production.",
       "source": "Business Insider",
       "date": "Dec 4, 2026",
-      "image": "blog-images/news_0.jpg",
+      "image": "blog-images/news_1.jpg",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.businessinsider.com/effort-is-the-new-buzzword-in-influencer-marketing-2026-12"
@@ -16,7 +26,7 @@
       "summary": "Over two days in San Francisco, AI marketing startups made their case that the future belongs to brands that can talk to agents, agencies that bring judgment, and anyone who owns the context.",
       "source": "Adweek",
       "date": "Dec 3, 2026",
-      "image": "blog-images/news_1.png",
+      "image": "blog-images/news_2.png",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.adweek.com/media/forget-b2b-ai-marketing-startups-are-building-for-b2a/"
@@ -26,7 +36,7 @@
       "summary": "The new rules of agency growth and how to build for the next stage.",
       "source": "Adweek",
       "date": "Dec 3, 2026",
-      "image": "blog-images/news_2.jpg",
+      "image": "blog-images/news_3.jpg",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.adweek.com/brand-marketing/the-business-of-growing-independent-agencies-3-leaders-share-their-strategies/"
@@ -36,7 +46,7 @@
       "summary": "This story was originally published in On Background with Mark Stenberg, a free weekly newsletter that explores the key themes shaping the media industry. You can sign up for it here.Two […]",
       "source": "Adweek",
       "date": "Dec 3, 2026",
-      "image": "blog-images/news_3.png",
+      "image": "blog-images/news_4.png",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.adweek.com/media/soon-no-two-people-will-see-the-same-website/"
@@ -46,50 +56,40 @@
       "summary": "Microsoft hired Chris Manzini, previously head of communications at PepsiCo, as its spokesperson.",
       "source": "Business Insider",
       "date": "Dec 2, 2026",
-      "image": "blog-images/news_4.jpg",
+      "image": "blog-images/news_5.jpg",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.businessinsider.com/microsoft-names-pepsico-executive-as-new-spokesperson-read-the-memo-2026-12"
     },
     {
-      "title": "Carlsberg is using eye",
-      "summary": "The Danish brewer created a new marketing system based on a 2.5-year research project that used eye-tracking data to measure ad engagement.",
-      "source": "Business Insider",
-      "date": "Dec 2, 2026",
-      "image": "blog-images/news_5.jpg",
-      "category": "Industry News",
-      "emoji": "📰",
-      "url": "https://www.businessinsider.com/carlsberg-reshapes-ad-buying-strategy-around-attention-2026-12"
-    },
-    {
-      "title": "The Evolution of SEO: From Basics to the Rise of GEO & AI in Digital Marketing",
-      "summary": "The Evolution of SEO: From Basics to the Rise of GEO & AI in Digital Marketing | GetWyse Podcastyoutube.com",
+      "title": "THE CLUB REPORT: ARCHIE LUXURY HAS A LIVE CRASH OUT AND FIRES CHOCOLUX, MARKETING GENIUS, OR REAL?",
+      "summary": "THE CLUB REPORT: ARCHIE LUXURY HAS A LIVE CRASH OUT AND FIRES CHOCOLUX, MARKETING GENIUS, OR REAL?youtube.com",
       "source": "YouTube",
-      "date": "Dec 6, 2026",
+      "date": "Dec 7, 2026",
       "image": null,
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://www.youtube.com/supported_browsers?next_url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DknRtHLplneA"
+      "url": "https://www.youtube.com/supported_browsers?next_url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DrwmdWsLUXAk"
     },
     {
-      "title": "Questions & Answers",
-      "summary": "Answers to common questions about consultations, pricing, project scope, and working with LOTUS Marketing Solutions.",
-      "source": "Lotusmarketingsolutions.com",
-      "date": "Dec 6, 2026",
-      "image": "blog-images/news_7.jpg",
+      "title": "Marketing Central: Unleash Your Human Voice & Cultivate Cannabis Community",
+      "summary": "BestCopyNow Agency is a cannabis speaker and educator led by Cynthia Saarie, known as GrammaWeed. The agency’s current focus is speaking to groups and providing cannabis education—not dispensary marke",
+      "source": "Bestcopynow.com",
+      "date": "Dec 7, 2026",
+      "image": "blog-images/news_7.png",
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://www.lotusmarketingsolutions.com/questions-and-answers"
+      "url": "https://bestcopynow.com/marketing-central/"
     },
     {
-      "title": "What will it take to build a sustainable FPO ecosystem for the future",
-      "summary": "FPOs need to build expertise, scale and competitiveness around a few identified commodities, supported by continuous handholding, professional management, patient capital and dependable market linkage",
-      "source": "BusinessLine",
-      "date": "Dec 6, 2026",
-      "image": "blog-images/news_8.jpg",
+      "title": "AI social media assistant: What it does and how to choose one",
+      "summary": "Save time with an AI social media assistant. Learn what it does, where it falls short, and how to choose the right one for your team.\nThe post AI social media assistant: What it does and how to choose",
+      "source": "Hootsuite.com",
+      "date": "Dec 7, 2026",
+      "image": "blog-images/news_8.png",
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/what-will-it-take-to-build-a-sustainable-fpo-ecosystem-for-the-future/article71780854.ece"
+      "url": "https://blog.hootsuite.com/ai-social-media-assistant/"
     }
   ],
   "jobs": [
