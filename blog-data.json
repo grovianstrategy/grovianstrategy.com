@@ -1,12 +1,42 @@
 {
-  "updated": "2026-12-08T08:56:25.075Z",
+  "updated": "2026-12-09T08:26:32.870Z",
   "news": [
+    {
+      "title": "Inside the career of now",
+      "summary": "Walsh spent 40 years at Accenture before being fired. The firm said he'd violated policy by having an undisclosed relationship with a colleague.",
+      "source": "Business Insider",
+      "date": "Dec 7, 2026",
+      "image": "blog-images/news_0.jpg",
+      "category": "Industry News",
+      "emoji": "📰",
+      "url": "https://www.businessinsider.com/john-walsh-accenture-americas-ceo-career-fired-2026-12"
+    },
+    {
+      "title": "Microsoft's AI CEO says its models lag OpenAI and Anthropic's frontier ones by design",
+      "summary": "Mustafa Suleyman, Microsoft AI's CEO, said lagging AI's frontier, set by OpenAI and Anthropic, is a strategy for his research lab.",
+      "source": "Business Insider",
+      "date": "Dec 7, 2026",
+      "image": "blog-images/news_1.jpg",
+      "category": "Industry News",
+      "emoji": "📰",
+      "url": "https://www.businessinsider.com/microsoft-ai-ceo-says-it-lags-openai-anthropic-deliberately-2026-12"
+    },
+    {
+      "title": "Why The New York Times can afford to pay more for Letterboxd than anyone else",
+      "summary": "Does it make sense for The New York Times to pay $330 million for Letterboxd, a website where people talk about movies? Yes, probably.",
+      "source": "Business Insider",
+      "date": "Dec 7, 2026",
+      "image": "blog-images/news_2.jpg",
+      "category": "Industry News",
+      "emoji": "📰",
+      "url": "https://www.businessinsider.com/why-new-york-times-can-afford-pay-330-million-letterboxd-2026-12"
+    },
     {
       "title": "Bending Spoons CEO Luca Ferrari shares his 2 best investments — and his biggest failure",
       "summary": "Bending Spoons CEO Luca Ferrari says he took valuable lessons from the failure of his first startup that shaped his new company's strategy.",
       "source": "Business Insider",
       "date": "Dec 6, 2026",
-      "image": "blog-images/news_0.jpg",
+      "image": "blog-images/news_3.jpg",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.businessinsider.com/bending-spoons-luca-ferrari-hits-misses-millions-best-worst-investments-2026-12"
@@ -16,7 +46,7 @@
       "summary": "Creators and brands are upping the quality of their ads in a new marketing strategy defined by greater effort (effortmaxxing) and high production.",
       "source": "Business Insider",
       "date": "Dec 4, 2026",
-      "image": "blog-images/news_1.jpg",
+      "image": "blog-images/news_4.jpg",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.businessinsider.com/effort-is-the-new-buzzword-in-influencer-marketing-2026-12"
@@ -26,93 +56,74 @@
       "summary": "Over two days in San Francisco, AI marketing startups made their case that the future belongs to brands that can talk to agents, agencies that bring judgment, and anyone who owns the context.",
       "source": "Adweek",
       "date": "Dec 3, 2026",
-      "image": "blog-images/news_2.png",
+      "image": "blog-images/news_5.png",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.adweek.com/media/forget-b2b-ai-marketing-startups-are-building-for-b2a/"
     },
     {
-      "title": "The Business of Growing Independent Agencies: 3 Leaders Share Their Strategies",
-      "summary": "The new rules of agency growth and how to build for the next stage.",
-      "source": "Adweek",
-      "date": "Dec 3, 2026",
-      "image": "blog-images/news_3.jpg",
+      "title": "Best Setting Spray For Swimming – 2026 Reviews",
+      "summary": "Let’s be honest – trying to keep your makeup on while swimming feels like a losing battle. I remember a beach wedding where my carefully applied foundation literally melted off my face after five minu",
+      "source": "Vampyvarnish.com",
+      "date": "Dec 8, 2026",
+      "image": "blog-images/news_6.jpg",
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://www.adweek.com/brand-marketing/the-business-of-growing-independent-agencies-3-leaders-share-their-strategies/"
+      "url": "https://www.vampyvarnish.com/best-setting-spray-for-swimming/"
     },
     {
-      "title": "Soon, No Two People Will See the Same Website",
-      "summary": "This story was originally published in On Background with Mark Stenberg, a free weekly newsletter that explores the key themes shaping the media industry. You can sign up for it here.Two […]",
-      "source": "Adweek",
-      "date": "Dec 3, 2026",
-      "image": "blog-images/news_4.png",
-      "category": "Industry News",
-      "emoji": "📰",
-      "url": "https://www.adweek.com/media/soon-no-two-people-will-see-the-same-website/"
-    },
-    {
-      "title": "Microsoft just named a PepsiCo executive as its new chief spokesperson. Read the memo.",
-      "summary": "Microsoft hired Chris Manzini, previously head of communications at PepsiCo, as its spokesperson.",
-      "source": "Business Insider",
-      "date": "Dec 2, 2026",
-      "image": "blog-images/news_5.jpg",
-      "category": "Industry News",
-      "emoji": "📰",
-      "url": "https://www.businessinsider.com/microsoft-names-pepsico-executive-as-new-spokesperson-read-the-memo-2026-12"
-    },
-    {
-      "title": "THE CLUB REPORT: ARCHIE LUXURY HAS A LIVE CRASH OUT AND FIRES CHOCOLUX, MARKETING GENIUS, OR REAL?",
-      "summary": "THE CLUB REPORT: ARCHIE LUXURY HAS A LIVE CRASH OUT AND FIRES CHOCOLUX, MARKETING GENIUS, OR REAL?youtube.com",
-      "source": "YouTube",
-      "date": "Dec 7, 2026",
-      "image": null,
-      "category": "Industry News",
-      "emoji": "📰",
-      "url": "https://www.youtube.com/supported_browsers?next_url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DrwmdWsLUXAk"
-    },
-    {
-      "title": "Marketing Central: Unleash Your Human Voice & Cultivate Cannabis Community",
-      "summary": "BestCopyNow Agency is a cannabis speaker and educator led by Cynthia Saarie, known as GrammaWeed. The agency’s current focus is speaking to groups and providing cannabis education—not dispensary marke",
-      "source": "Bestcopynow.com",
-      "date": "Dec 7, 2026",
+      "title": "IC Group Secures 3",
+      "summary": "Extension continues a multi-year relationship and supports consumer engagement and reward programs in the United States.Toronto, Ontario--(Newsfile Corp. - December 7, 2026) - IC Group Holdings Inc. (",
+      "source": "Cantech Letter",
+      "date": "Dec 8, 2026",
       "image": "blog-images/news_7.png",
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://bestcopynow.com/marketing-central/"
+      "url": "https://www.cantechletter.com/newswires/ic-group-secures-3-year-contract-extension-with-longstanding-global-leader-in-eye-health/"
     },
     {
-      "title": "AI social media assistant: What it does and how to choose one",
-      "summary": "Save time with an AI social media assistant. Learn what it does, where it falls short, and how to choose the right one for your team.\nThe post AI social media assistant: What it does and how to choose",
-      "source": "Hootsuite.com",
-      "date": "Dec 7, 2026",
-      "image": "blog-images/news_8.png",
+      "title": "Best Base Coat For Nails – 2026 Reviews",
+      "summary": "Let’s be honest-I’ve skipped the base coat more times than I’d like to admit. You paint on that gorgeous color, and two days later, it’s chipped, peeled, and your nails look stained. Sound familiar? A",
+      "source": "Vampyvarnish.com",
+      "date": "Dec 8, 2026",
+      "image": "blog-images/news_8.jpg",
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://blog.hootsuite.com/ai-social-media-assistant/"
+      "url": "https://www.vampyvarnish.com/best-base-coat-for-nails/"
     }
   ],
   "jobs": [
+    {
+      "title": "9 Best AI Marketing Agencies and Ideas (2027)",
+      "summary": "Artificial intelligence is creating a new wave of marketing agencies. Here's a list of the best AI marketing agency ideas and companies of 2027.",
+      "source": "Assembly.com",
+      "date": "Dec 7, 2026",
+      "image": "blog-images/jobs_0.jpg",
+      "category": "Jobs",
+      "emoji": "💼",
+      "url": "https://assembly.com/blog/ai-marketing-agency",
+      "showSource": true
+    },
     {
       "title": "Should I Hire a Digital Marketing Agency or Do It Myself?",
       "summary": "DIY digital marketing costs time - 6+ hours a week - while freelancers and agencies buy expertise and consistency. A plain-English guide to choosing your path.",
       "source": "Klikful.com",
       "date": "Nov 28, 2026",
-      "image": "blog-images/jobs_0.png",
+      "image": "blog-images/jobs_1.png",
       "category": "Jobs",
       "emoji": "💼",
       "url": "https://klikful.com/blog/hire-agency-or-diy-digital-marketing/",
       "showSource": true
     },
     {
-      "title": "How To Choose A Digital Marketing Agency In Muscat, Oman",
-      "summary": "Choosing a digital marketing agency in Muscat? Use our 5-step process, 15 questions to ask, red flags and OMR price ranges before you sign a contract.",
-      "source": "Hobrista.com",
-      "date": "Nov 21, 2026",
-      "image": "blog-images/jobs_1.jpg",
+      "title": "180+ Social Media Holidays for 2027: Your Full Calendar (+ Post Ideas)",
+      "summary": "Every 2027 social media holiday in one calendar: national holidays, cultural events and quirky days, with post ideas for each. Updated for 2027.",
+      "source": "Buffer.com",
+      "date": "Dec 7, 2026",
+      "image": "blog-images/jobs_2.png",
       "category": "Jobs",
       "emoji": "💼",
-      "url": "https://hobrista.com/blog/how-to-choose-digital-marketing-agency-muscat/",
+      "url": "https://buffer.com/resources/social-media-holidays/",
       "showSource": true
     }
   ],
