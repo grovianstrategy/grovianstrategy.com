@@ -1,12 +1,52 @@
 {
-  "updated": "2026-12-10T11:57:20.267Z",
+  "updated": "2026-12-11T12:42:02.626Z",
   "news": [
+    {
+      "title": "More Media Companies Piling In Gives Creators the Upper Hand",
+      "summary": "Newsletter platforms, podcast companies, talent agencies, digital publishers—everyone is building themselves around a single business: monetizing creators.",
+      "source": "Adweek",
+      "date": "Dec 10, 2026",
+      "image": "blog-images/news_0.png",
+      "category": "Industry News",
+      "emoji": "📰",
+      "url": "https://www.adweek.com/media/everyone-creator-company-now/"
+    },
+    {
+      "title": "Investors say hot inflation is driving them back to the debasement trade in 2027 and beyond",
+      "summary": "\"The only way this country's ever made it out of high debt is to inflate our way out,\" says John Montgomery.",
+      "source": "Business Insider",
+      "date": "Dec 9, 2026",
+      "image": "blog-images/news_1.jpg",
+      "category": "Industry News",
+      "emoji": "📰",
+      "url": "https://www.businessinsider.com/debasement-trade-2027-how-to-invest-gold-bitcoin-inflation-tips-2026-12"
+    },
+    {
+      "title": "There's a hot new job title in marketing",
+      "summary": "Brands are creating \"agentic commerce\" roles, charged with ensuring their products show up in AI chatbots and shopping agents.",
+      "source": "Business Insider",
+      "date": "Dec 9, 2026",
+      "image": "blog-images/news_2.jpg",
+      "category": "Industry News",
+      "emoji": "📰",
+      "url": "https://www.businessinsider.com/agentic-commerce-emerging-hottest-new-marketing-role-2026-12"
+    },
+    {
+      "title": "Messed up? Make an ad about it.",
+      "summary": "Skims' self-deprecating advent calendar apology ad is the latest example of brands turning corporate contrition into a marketing strategy.",
+      "source": "Business Insider",
+      "date": "Dec 9, 2026",
+      "image": "blog-images/news_3.jpg",
+      "category": "Industry News",
+      "emoji": "📰",
+      "url": "https://www.businessinsider.com/the-rise-of-corporate-apologies-as-a-marketing-strategy-2026-12"
+    },
     {
       "title": "I’m a reformed cybercriminal. Here are 4 ways to improve your digital security if you only have 30 minutes.",
       "summary": "Former cybercriminal Brett Shannon Johnson explains how AI transforms scams and shares nonnegotiable steps to protect identity and finances.",
       "source": "Business Insider",
       "date": "Dec 9, 2026",
-      "image": "blog-images/news_0.jpg",
+      "image": "blog-images/news_4.jpg",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.businessinsider.com/reformed-cybercriminal-shares-basic-everyday-cybersecurity-tips-2026-12"
@@ -16,80 +56,40 @@
       "summary": "Plus, how data, AI, and audience segmentation are reshaping customer engagement and repeat purchase strategies.",
       "source": "Adweek",
       "date": "Dec 8, 2026",
-      "image": "blog-images/news_1.png",
+      "image": "blog-images/news_5.png",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.adweek.com/brand-marketing/from-first-purchase-to-lifelong-brand-loyalty-7-creative-and-marketing-leaders-on-building-communities/"
     },
     {
-      "title": "Inside the career of now",
-      "summary": "Walsh spent 40 years at Accenture before being fired. The firm said he'd violated policy by having an undisclosed relationship with a colleague.",
-      "source": "Business Insider",
-      "date": "Dec 7, 2026",
-      "image": "blog-images/news_2.jpg",
+      "title": "Meta’s Nicola Mendelsohn on Ad Pricing, Muse Growth, and Agentic Commerce",
+      "summary": "Meta's global business head explained why ads aren't coming to Muse just yet, and WPP Media is projecting a $1.3 trillion year for global advertising.",
+      "source": "Adweek",
+      "date": "Dec 10, 2026",
+      "image": "blog-images/news_6.png",
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://www.businessinsider.com/john-walsh-accenture-americas-ceo-career-fired-2026-12"
+      "url": "https://www.adweek.com/media/metas-nicola-mendelsohn-on-ads-pricing-muse-growth-and-agentic-commerce/"
     },
     {
-      "title": "Microsoft's AI CEO says its models lag OpenAI and Anthropic's frontier ones by design",
-      "summary": "Mustafa Suleyman, Microsoft AI's CEO, said lagging AI's frontier, set by OpenAI and Anthropic, is a strategy for his research lab.",
-      "source": "Business Insider",
-      "date": "Dec 7, 2026",
-      "image": "blog-images/news_3.jpg",
-      "category": "Industry News",
-      "emoji": "📰",
-      "url": "https://www.businessinsider.com/microsoft-ai-ceo-says-it-lags-openai-anthropic-deliberately-2026-12"
-    },
-    {
-      "title": "Why The New York Times can afford to pay more for Letterboxd than anyone else",
-      "summary": "Does it make sense for The New York Times to pay $330 million for Letterboxd, a website where people talk about movies? Yes, probably.",
-      "source": "Business Insider",
-      "date": "Dec 7, 2026",
-      "image": "blog-images/news_4.jpg",
-      "category": "Industry News",
-      "emoji": "📰",
-      "url": "https://www.businessinsider.com/why-new-york-times-can-afford-pay-330-million-letterboxd-2026-12"
-    },
-    {
-      "title": "Bending Spoons CEO Luca Ferrari shares his 2 best investments — and his biggest failure",
-      "summary": "Bending Spoons CEO Luca Ferrari says he took valuable lessons from the failure of his first startup that shaped his new company's strategy.",
-      "source": "Business Insider",
-      "date": "Dec 6, 2026",
-      "image": "blog-images/news_5.jpg",
-      "category": "Industry News",
-      "emoji": "📰",
-      "url": "https://www.businessinsider.com/bending-spoons-luca-ferrari-hits-misses-millions-best-worst-investments-2026-12"
-    },
-    {
-      "title": "zernio",
-      "summary": "The official Python library for the Zernio API: marketing infrastructure for agents (posting, inbox, ads, analytics, SMS/WhatsApp/calls, conversions)",
-      "source": "Pypi.org",
-      "date": "Dec 9, 2026",
+      "title": "Website Development, E-Commerce & Digital Marketing",
+      "summary": "Website Development, E-Commerce & Digital Marketing | Neo Digital Servicesyoutube.com",
+      "source": "YouTube",
+      "date": "Dec 10, 2026",
       "image": null,
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://pypi.org/project/zernio-sdk/1.5.47/"
+      "url": "https://www.youtube.com/supported_browsers?next_url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dn31ltkPKDzk"
     },
     {
-      "title": "The Most Coveted Kicks and Collectibles Worth Wrapping",
-      "summary": "From coveted Jordan sneakers and hyped collabs to collectible LEGO sets and streetwear, these are the kicks and collectibles worth wrapping up this Christmas.",
-      "source": "Highsnobiety",
-      "date": "Dec 9, 2026",
-      "image": "blog-images/news_7.jpg",
+      "title": "I spent a week with the Huawei Pura X Max, and it’s raised my expectations for the iPhone Duo 2",
+      "summary": "The Huawei Pura X Max set the pace for the iPhone Duo and Galaxy Z Fold 8 — and it might be the most complete wide foldable of the lot.",
+      "source": "TechRadar",
+      "date": "Dec 10, 2026",
+      "image": "blog-images/news_8.jpg",
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://www.highsnobiety.com/p/goat-last-minute-christmas-shopping-jordan-nike-lego/"
-    },
-    {
-      "title": "Uttar Pradesh emerges as horticulture powerhouse, moves to global markets",
-      "summary": "Uttar Pradesh is emerging as a leader in horticultural production, particularly in vegetables and fruits. The state's agricultural output has significantly increased over the past decade, showcasing i",
-      "source": "The Times of India",
-      "date": "Dec 9, 2026",
-      "image": "blog-images/news_8.png",
-      "category": "Industry News",
-      "emoji": "📰",
-      "url": "https://timesofindia.indiatimes.com/city/lucknow/uttar-pradesh-emerges-as-horticulture-powerhouse-moves-to-global-markets/articleshow/136591437.cms"
+      "url": "https://www.techradar.com/phones/huawei-phones/i-spent-a-week-with-the-huawei-pura-x-max-and-its-raised-my-expectations-for-the-iphone-duo-2-and-galaxy-z-fold-9"
     }
   ],
   "jobs": [
