@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T12:53:02.878Z",
+  "updated": "2026-12-13T10:41:56.827Z",
   "news": [
     {
       "title": "Lowe’s Is Targeting a $1 Billion Ad Business",
@@ -62,43 +62,54 @@
       "url": "https://www.businessinsider.com/agentic-commerce-emerging-hottest-new-marketing-role-2026-12"
     },
     {
-      "title": "Book Marketing Packages & Pricing — Story to Soul Studio",
-      "summary": "Cinematic book trailers, mockups, graphics, author websites, social media ads, newsletter distribution, Christmas reader campaigns and video animation.",
-      "source": "Lovable.app",
-      "date": "Dec 11, 2026",
-      "image": "blog-images/news_6.png",
+      "title": "Holiday fast",
+      "summary": "The new fast-food holiday meal boxes appealed to my nostalgia — and were a big hit with my kids. I wish they were easier to get.",
+      "source": "Business Insider",
+      "date": "Dec 12, 2026",
+      "image": "blog-images/news_6.jpg",
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://getmorevisibility.lovable.app/marketing"
+      "url": "https://www.businessinsider.com/holiday-meal-boxes-hard-get-mcdonalds-burger-king-wendys-2026-12"
     },
     {
-      "title": "late",
-      "summary": "The official Python library for the Zernio API: marketing infrastructure for agents (posting, inbox, ads, analytics, SMS/WhatsApp/calls, conversions)",
-      "source": "Pypi.org",
-      "date": "Dec 11, 2026",
+      "title": "Ex",
+      "summary": "Former Lagos Assembly member Segun Olulade dressed as Santa Claus to share gifts with traders and residents at Aiyetoro Market, Epe, and backed the APC for\n\nRead More: https://punchng.com/ex-lawmaker-",
+      "source": "The Punch",
+      "date": "Dec 12, 2026",
+      "image": "blog-images/news_7.jpg",
+      "category": "Industry News",
+      "emoji": "📰",
+      "url": "https://punchng.com/ex-lawmaker-dresses-as-santa-shares-gifts-in-lagos/"
+    },
+    {
+      "title": "M2 Smart Villas In Capital Smart City - A Project By M2 Developers | Q&A Part 6/8",
+      "summary": "M2 Smart Villas In Capital Smart City - A Project By M2 Developers | Q&A Part 6/8 | M2 Marketingyoutube.com",
+      "source": "YouTube",
+      "date": "Dec 12, 2026",
       "image": null,
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://pypi.org/project/late-sdk/1.6.32/"
-    },
-    {
-      "title": "Influencer streams are the new charity telethons",
-      "summary": "Nearly half of Gen Z donors say they've given via a creator livestream, video, or podcast, as social-media influencers help draw attention to causes.",
-      "source": "Business Insider",
-      "date": "Dec 11, 2026",
-      "image": "blog-images/news_8.jpg",
-      "category": "Industry News",
-      "emoji": "📰",
-      "url": "https://www.businessinsider.com/creator-streams-are-the-new-charity-telethons-2026-12"
+      "url": "https://www.youtube.com/supported_browsers?next_url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DTitInhs3IHQ"
     }
   ],
   "jobs": [
+    {
+      "title": "Digital Marketing Recruiters Releases Guide to Restructuring Marketing Teams Around AI",
+      "summary": "TechMagazine.io is the go-to digital platform for tech enthusiasts, professionals, and innovators seeking the latest insights, trends, and tools in the tech…",
+      "source": "Techmagazine.io",
+      "date": "Dec 11, 2026",
+      "image": null,
+      "category": "Jobs",
+      "emoji": "💼",
+      "url": "https://techmagazine.io/news/digital-marketing-recruiters-releases-guide-to-restructuring-marketing-teams-around-ai/",
+      "showSource": true
+    },
     {
       "title": "9 Best AI Marketing Agencies and Ideas (2027)",
       "summary": "Artificial intelligence is creating a new wave of marketing agencies. Here's a list of the best AI marketing agency ideas and companies of 2027.",
       "source": "Assembly.com",
       "date": "Dec 7, 2026",
-      "image": "blog-images/jobs_0.jpg",
+      "image": "blog-images/jobs_1.jpg",
       "category": "Jobs",
       "emoji": "💼",
       "url": "https://assembly.com/blog/ai-marketing-agency",
@@ -109,7 +120,7 @@
       "summary": "DIY digital marketing costs time - 6+ hours a week - while freelancers and agencies buy expertise and consistency. A plain-English guide to choosing your path.",
       "source": "Klikful.com",
       "date": "Nov 28, 2026",
-      "image": "blog-images/jobs_1.png",
+      "image": "blog-images/jobs_2.png",
       "category": "Jobs",
       "emoji": "💼",
       "url": "https://klikful.com/blog/hire-agency-or-diy-digital-marketing/",
@@ -120,7 +131,7 @@
       "summary": "Every 2027 social media holiday in one calendar: national holidays, cultural events and quirky days, with post ideas for each. Updated for 2027.",
       "source": "Buffer.com",
       "date": "Dec 7, 2026",
-      "image": "blog-images/jobs_2.png",
+      "image": "blog-images/jobs_3.png",
       "category": "Jobs",
       "emoji": "💼",
       "url": "https://buffer.com/resources/social-media-holidays/",
