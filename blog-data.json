@@ -1,12 +1,22 @@
 {
-  "updated": "2026-12-14T11:26:49.474Z",
+  "updated": "2026-12-15T17:30:21.658Z",
   "news": [
+    {
+      "title": "Clear Channel Outdoor Makes Senior Leadership Changes",
+      "summary": "John Halley will take on additional responsibilities as chief commercial officer in the revamp.",
+      "source": "Adweek",
+      "date": "Dec 14, 2026",
+      "image": "blog-images/news_0.png",
+      "category": "Industry News",
+      "emoji": "📰",
+      "url": "https://www.adweek.com/media/clear-channel-outdoor-makes-senior-leadership-changes/"
+    },
     {
       "title": "Lowe’s Is Targeting a $1 Billion Ad Business",
       "summary": "Lowe’s Media Network will surpass $500 million this year.",
       "source": "Adweek",
       "date": "Dec 11, 2026",
-      "image": "blog-images/news_0.jpg",
+      "image": "blog-images/news_1.jpg",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.adweek.com/commerce/lowes-is-targeting-a-1-billion-ad-business/"
@@ -16,7 +26,7 @@
       "summary": "Plus, why TikTok Shop made more sense when Ulta stopped treating it like a distribution channel.",
       "source": "Adweek",
       "date": "Dec 11, 2026",
-      "image": "blog-images/news_1.png",
+      "image": "blog-images/news_2.png",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.adweek.com/brand-marketing/why-ulta-beauty-is-leading-with-a-human-ai-strategy-ft-kelly-mahoney/"
@@ -26,7 +36,7 @@
       "summary": "A version of this story was originally published in On Background with Mark Stenberg, a free weekly newsletter that explores the key themes shaping the media industry. You can sign […]",
       "source": "Adweek",
       "date": "Dec 11, 2026",
-      "image": "blog-images/news_2.jpg",
+      "image": "blog-images/news_3.jpg",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.adweek.com/media/mythicals-jacob-moncrief-were-getting-the-same-rfps-as-major-digital-publishers/"
@@ -36,7 +46,7 @@
       "summary": "Newsletter platforms, podcast companies, talent agencies, digital publishers—everyone is building themselves around a single business: monetizing creators.",
       "source": "Adweek",
       "date": "Dec 10, 2026",
-      "image": "blog-images/news_3.png",
+      "image": "blog-images/news_4.png",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.adweek.com/media/everyone-creator-company-now/"
@@ -46,50 +56,40 @@
       "summary": "\"The only way this country's ever made it out of high debt is to inflate our way out,\" says John Montgomery.",
       "source": "Business Insider",
       "date": "Dec 9, 2026",
-      "image": "blog-images/news_4.jpg",
+      "image": "blog-images/news_5.jpg",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.businessinsider.com/debasement-trade-2027-how-to-invest-gold-bitcoin-inflation-tips-2026-12"
     },
     {
-      "title": "There's a hot new job title in marketing",
-      "summary": "Brands are creating \"agentic commerce\" roles, charged with ensuring their products show up in AI chatbots and shopping agents.",
-      "source": "Business Insider",
-      "date": "Dec 9, 2026",
-      "image": "blog-images/news_5.jpg",
-      "category": "Industry News",
-      "emoji": "📰",
-      "url": "https://www.businessinsider.com/agentic-commerce-emerging-hottest-new-marketing-role-2026-12"
-    },
-    {
-      "title": "Aston Martin staff quit over deal with 'weapons manufacturer' supplying Israeli troops",
-      "summary": "Staff members have left Aston Martin's Formula 1 team after being asked to create promotional material for new commercial partner Ondas, a Florida-based technology company that holds a multimillion-do",
-      "source": "GPblog.com",
-      "date": "Dec 13, 2026",
+      "title": "The Gulf’s Tourism Ambitions Will Turn Closer to Home",
+      "summary": "After years of courting Western travelers, Gulf destinations will redirect their tourism marketing dollars to attract the tourist next door.",
+      "source": "Skift",
+      "date": "Dec 14, 2026",
       "image": "blog-images/news_6.jpg",
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://www.gpblog.com/en/news/aston-martin-staff-quit-over-deal-with-weapons-manufacturer-supplying-israeli-troops"
+      "url": "https://skift.com/2026/12/14/the-gulfs-tourism-ambitions-will-turn-closer-to-home/"
     },
     {
-      "title": "RBI's rupee measures dominate Malhotra's 2",
-      "summary": "The rupee has depreciated around 9.21% since Malhotra took charge on December 11, 2024, when it was trading at ₹84.84 against the US dollar",
-      "source": "BusinessLine",
-      "date": "Dec 13, 2026",
-      "image": "blog-images/news_7.jpg",
+      "title": "late",
+      "summary": "The official Python library for the Zernio API: marketing infrastructure for agents (posting, inbox, ads, analytics, SMS/WhatsApp/calls, conversions)",
+      "source": "Pypi.org",
+      "date": "Dec 14, 2026",
+      "image": null,
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://www.thehindubusinessline.com/markets/forex/rbis-rupee-measures-dominate-malhotras-2-year-governorship/article71810479.ece"
+      "url": "https://pypi.org/project/late-sdk/1.6.93/"
     },
     {
-      "title": "I lost my job at 57 and grew insecure while job",
-      "summary": "After an unexpected layoff in his 50s, Robert Steffek struggled to find a new job, so he took his career in another direction.",
-      "source": "Business Insider",
-      "date": "Dec 13, 2026",
-      "image": "blog-images/news_8.jpg",
+      "title": "zernio",
+      "summary": "The official Python library for the Zernio API: marketing infrastructure for agents (posting, inbox, ads, analytics, SMS/WhatsApp/calls, conversions)",
+      "source": "Pypi.org",
+      "date": "Dec 14, 2026",
+      "image": null,
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://www.businessinsider.com/57-and-laid-off-insecure-until-mindset-shift-2026-12"
+      "url": "https://pypi.org/project/zernio-sdk/1.6.93/"
     }
   ],
   "jobs": [
