@@ -1,12 +1,32 @@
 {
-  "updated": "2026-12-15T17:30:21.658Z",
+  "updated": "2026-12-16T10:30:38.733Z",
   "news": [
+    {
+      "title": "Kotak Bank to double cybersecurity spending share to 20% of technology budget",
+      "summary": "Kotak Mahindra Bank plans to raise cybersecurity’s share of its technology budget to 20% from 10% as AI-powered cyberattacks threaten digital banking.",
+      "source": "Bloomberg",
+      "date": "Dec 15, 2026",
+      "image": "blog-images/news_0.jpg",
+      "category": "Industry News",
+      "emoji": "📰",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/kotak-mahindra-bank-to-double-cybersecurity-budget-share-as-ai-threats-rise"
+    },
+    {
+      "title": "Read the memo showing the leaders running Skydance's enterprise product and tech teams — and who is out",
+      "summary": "Skydance has selected leaders for its enterprise product and tech team from Paramount and WBD. Read the full memo outlining the changes.",
+      "source": "Business Insider",
+      "date": "Dec 14, 2026",
+      "image": "blog-images/news_1.jpg",
+      "category": "Industry News",
+      "emoji": "📰",
+      "url": "https://www.businessinsider.com/skydance-enterprise-product-tech-leadership-structure-paramount-wbd-david-ellison-2026-12"
+    },
     {
       "title": "Clear Channel Outdoor Makes Senior Leadership Changes",
       "summary": "John Halley will take on additional responsibilities as chief commercial officer in the revamp.",
       "source": "Adweek",
       "date": "Dec 14, 2026",
-      "image": "blog-images/news_0.png",
+      "image": "blog-images/news_2.png",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.adweek.com/media/clear-channel-outdoor-makes-senior-leadership-changes/"
@@ -16,7 +36,7 @@
       "summary": "Lowe’s Media Network will surpass $500 million this year.",
       "source": "Adweek",
       "date": "Dec 11, 2026",
-      "image": "blog-images/news_1.jpg",
+      "image": "blog-images/news_3.jpg",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.adweek.com/commerce/lowes-is-targeting-a-1-billion-ad-business/"
@@ -26,7 +46,7 @@
       "summary": "Plus, why TikTok Shop made more sense when Ulta stopped treating it like a distribution channel.",
       "source": "Adweek",
       "date": "Dec 11, 2026",
-      "image": "blog-images/news_2.png",
+      "image": "blog-images/news_4.png",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.adweek.com/brand-marketing/why-ulta-beauty-is-leading-with-a-human-ai-strategy-ft-kelly-mahoney/"
@@ -36,63 +56,54 @@
       "summary": "A version of this story was originally published in On Background with Mark Stenberg, a free weekly newsletter that explores the key themes shaping the media industry. You can sign […]",
       "source": "Adweek",
       "date": "Dec 11, 2026",
-      "image": "blog-images/news_3.jpg",
+      "image": "blog-images/news_5.jpg",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.adweek.com/media/mythicals-jacob-moncrief-were-getting-the-same-rfps-as-major-digital-publishers/"
     },
     {
-      "title": "More Media Companies Piling In Gives Creators the Upper Hand",
-      "summary": "Newsletter platforms, podcast companies, talent agencies, digital publishers—everyone is building themselves around a single business: monetizing creators.",
-      "source": "Adweek",
-      "date": "Dec 10, 2026",
-      "image": "blog-images/news_4.png",
-      "category": "Industry News",
-      "emoji": "📰",
-      "url": "https://www.adweek.com/media/everyone-creator-company-now/"
-    },
-    {
-      "title": "Investors say hot inflation is driving them back to the debasement trade in 2027 and beyond",
-      "summary": "\"The only way this country's ever made it out of high debt is to inflate our way out,\" says John Montgomery.",
-      "source": "Business Insider",
-      "date": "Dec 9, 2026",
-      "image": "blog-images/news_5.jpg",
-      "category": "Industry News",
-      "emoji": "📰",
-      "url": "https://www.businessinsider.com/debasement-trade-2027-how-to-invest-gold-bitcoin-inflation-tips-2026-12"
-    },
-    {
-      "title": "The Gulf’s Tourism Ambitions Will Turn Closer to Home",
-      "summary": "After years of courting Western travelers, Gulf destinations will redirect their tourism marketing dollars to attract the tourist next door.",
-      "source": "Skift",
-      "date": "Dec 14, 2026",
+      "title": "Inside the Rise of the AI Co",
+      "summary": "The advent of AI is raising important questions about how to embrace these tools without losing the people and creative thinking that give a business its value.",
+      "source": "Vogue",
+      "date": "Dec 15, 2026",
       "image": "blog-images/news_6.jpg",
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://skift.com/2026/12/14/the-gulfs-tourism-ambitions-will-turn-closer-to-home/"
+      "url": "https://www.vogue.com/article/inside-the-rise-of-the-ai-co-founder"
     },
     {
-      "title": "late",
-      "summary": "The official Python library for the Zernio API: marketing infrastructure for agents (posting, inbox, ads, analytics, SMS/WhatsApp/calls, conversions)",
-      "source": "Pypi.org",
-      "date": "Dec 14, 2026",
-      "image": null,
+      "title": "Content Strategy Tip, Instagram Formats for 2027, and Industry News",
+      "summary": "Our Christmas gift to you: an extra $100 off the best Social Media Marketing World tickets, through Friday only. Unwrap my $100 off → Here’s a recap of the most important insights, trends, and updates",
+      "source": "Socialmediaexaminer.com",
+      "date": "Dec 15, 2026",
+      "image": "blog-images/news_7.png",
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://pypi.org/project/late-sdk/1.6.93/"
+      "url": "https://www.socialmediaexaminer.com/content-strategy-tip-instagram-formats-for-2027-and-industry-news/"
     },
     {
-      "title": "zernio",
-      "summary": "The official Python library for the Zernio API: marketing infrastructure for agents (posting, inbox, ads, analytics, SMS/WhatsApp/calls, conversions)",
-      "source": "Pypi.org",
-      "date": "Dec 14, 2026",
-      "image": null,
+      "title": "Maîtriser l’expérience premium sur Officiel",
+      "summary": "Je joue gros depuis des années, que ce soit sur les hippodromes ou lors des grands rendez-vous sportifs. La rapidité compte, mais la discrétion et le service personnalisé comptent encore plus. Quand o",
+      "source": "Sinhalanet.net",
+      "date": "Dec 15, 2026",
+      "image": "blog-images/news_8.jpg",
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://pypi.org/project/zernio-sdk/1.6.93/"
+      "url": "https://www.sinhalanet.net/maitriser-l-experience-premium-sur-officiel-spinsy-ae22d947"
     }
   ],
   "jobs": [
+    {
+      "title": "How to Choose a Marketing Agency in Miami",
+      "summary": "How to choose a marketing agency in Miami: what it costs, what to ask, what Google says you must be told and the red flags that should end the talk.",
+      "source": "Davidmbitton.com",
+      "date": "Dec 14, 2026",
+      "image": "blog-images/jobs_0.jpg",
+      "category": "Jobs",
+      "emoji": "💼",
+      "url": "https://www.davidmbitton.com/blog/how-to-choose-a-marketing-agency-in-miami/",
+      "showSource": true
+    },
     {
       "title": "Digital Marketing Recruiters Releases Guide to Restructuring Marketing Teams Around AI",
       "summary": "TechMagazine.io is the go-to digital platform for tech enthusiasts, professionals, and innovators seeking the latest insights, trends, and tools in the tech…",
@@ -109,21 +120,10 @@
       "summary": "Artificial intelligence is creating a new wave of marketing agencies. Here's a list of the best AI marketing agency ideas and companies of 2027.",
       "source": "Assembly.com",
       "date": "Dec 7, 2026",
-      "image": "blog-images/jobs_1.jpg",
+      "image": "blog-images/jobs_2.jpg",
       "category": "Jobs",
       "emoji": "💼",
       "url": "https://assembly.com/blog/ai-marketing-agency",
-      "showSource": true
-    },
-    {
-      "title": "Should I Hire a Digital Marketing Agency or Do It Myself?",
-      "summary": "DIY digital marketing costs time - 6+ hours a week - while freelancers and agencies buy expertise and consistency. A plain-English guide to choosing your path.",
-      "source": "Klikful.com",
-      "date": "Nov 28, 2026",
-      "image": "blog-images/jobs_2.png",
-      "category": "Jobs",
-      "emoji": "💼",
-      "url": "https://klikful.com/blog/hire-agency-or-diy-digital-marketing/",
       "showSource": true
     },
     {
