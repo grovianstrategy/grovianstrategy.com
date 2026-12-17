@@ -1,12 +1,22 @@
 {
-  "updated": "2026-12-16T10:30:38.733Z",
+  "updated": "2026-12-17T03:49:55.144Z",
   "news": [
+    {
+      "title": "How Mattel is evolving from toymaker to entertainment company via fandom",
+      "summary": "A brand-centric strategy seeks to better position the company as commerce and content converge, says Chief Commercial Officer Sanjay Luthra.",
+      "source": "Marketing Dive",
+      "date": "Dec 15, 2026",
+      "image": "blog-images/news_0.jpg",
+      "category": "Industry News",
+      "emoji": "📰",
+      "url": "https://www.marketingdive.com/news/how-mattel-is-evolving-from-toymaker-to-entertainment-company-via-fandom/877188/"
+    },
     {
       "title": "Kotak Bank to double cybersecurity spending share to 20% of technology budget",
       "summary": "Kotak Mahindra Bank plans to raise cybersecurity’s share of its technology budget to 20% from 10% as AI-powered cyberattacks threaten digital banking.",
       "source": "Bloomberg",
       "date": "Dec 15, 2026",
-      "image": "blog-images/news_0.jpg",
+      "image": "blog-images/news_1.jpg",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.bloomberg.com/news/articles/2026-12-15/kotak-mahindra-bank-to-double-cybersecurity-budget-share-as-ai-threats-rise"
@@ -16,7 +26,7 @@
       "summary": "Skydance has selected leaders for its enterprise product and tech team from Paramount and WBD. Read the full memo outlining the changes.",
       "source": "Business Insider",
       "date": "Dec 14, 2026",
-      "image": "blog-images/news_1.jpg",
+      "image": "blog-images/news_2.jpg",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.businessinsider.com/skydance-enterprise-product-tech-leadership-structure-paramount-wbd-david-ellison-2026-12"
@@ -26,7 +36,7 @@
       "summary": "John Halley will take on additional responsibilities as chief commercial officer in the revamp.",
       "source": "Adweek",
       "date": "Dec 14, 2026",
-      "image": "blog-images/news_2.png",
+      "image": "blog-images/news_3.png",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.adweek.com/media/clear-channel-outdoor-makes-senior-leadership-changes/"
@@ -36,7 +46,7 @@
       "summary": "Lowe’s Media Network will surpass $500 million this year.",
       "source": "Adweek",
       "date": "Dec 11, 2026",
-      "image": "blog-images/news_3.jpg",
+      "image": "blog-images/news_4.jpg",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.adweek.com/commerce/lowes-is-targeting-a-1-billion-ad-business/"
@@ -46,50 +56,40 @@
       "summary": "Plus, why TikTok Shop made more sense when Ulta stopped treating it like a distribution channel.",
       "source": "Adweek",
       "date": "Dec 11, 2026",
-      "image": "blog-images/news_4.png",
+      "image": "blog-images/news_5.png",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.adweek.com/brand-marketing/why-ulta-beauty-is-leading-with-a-human-ai-strategy-ft-kelly-mahoney/"
     },
     {
-      "title": "Mythical’s Jacob Moncrief: ‘We’re Getting the Same RFPs as Major Digital Publishers’",
-      "summary": "A version of this story was originally published in On Background with Mark Stenberg, a free weekly newsletter that explores the key themes shaping the media industry. You can sign […]",
-      "source": "Adweek",
-      "date": "Dec 11, 2026",
-      "image": "blog-images/news_5.jpg",
-      "category": "Industry News",
-      "emoji": "📰",
-      "url": "https://www.adweek.com/media/mythicals-jacob-moncrief-were-getting-the-same-rfps-as-major-digital-publishers/"
-    },
-    {
-      "title": "Inside the Rise of the AI Co",
-      "summary": "The advent of AI is raising important questions about how to embrace these tools without losing the people and creative thinking that give a business its value.",
-      "source": "Vogue",
-      "date": "Dec 15, 2026",
+      "title": "Life360 Stock Drops 5% As Family Tracking App Maker Extends 44% Yearly Slump Amid Tech Sell",
+      "summary": "Life360 shares fell nearly 5% on the ASX amid a broad technology sell-off, extending a yearly decline of more than 40% despite growing users and upbeat analysts.",
+      "source": "Ibtimes.com.au",
+      "date": "Dec 16, 2026",
       "image": "blog-images/news_6.jpg",
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://www.vogue.com/article/inside-the-rise-of-the-ai-co-founder"
+      "url": "https://www.ibtimes.com.au/life360-shares-fall-tech-selloff-1880595"
     },
     {
-      "title": "Content Strategy Tip, Instagram Formats for 2027, and Industry News",
-      "summary": "Our Christmas gift to you: an extra $100 off the best Social Media Marketing World tickets, through Friday only. Unwrap my $100 off → Here’s a recap of the most important insights, trends, and updates",
-      "source": "Socialmediaexaminer.com",
-      "date": "Dec 15, 2026",
-      "image": "blog-images/news_7.png",
+      "title": "Corinthians' title wraps up Brazil's 2026 season; see all the champions",
+      "summary": "2026 U-17 Super Cup trophy; Corinthians and Athletico-PR contested the titleCredits: Rafael Ribeiro/CBFCorinthians' U-17 Super Cup triumph on Tuesday night (15) brought the 2026 Brazilian football sea",
+      "source": "Onefootball.com",
+      "date": "Dec 16, 2026",
+      "image": "blog-images/news_7.jpg",
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://www.socialmediaexaminer.com/content-strategy-tip-instagram-formats-for-2027-and-industry-news/"
+      "url": "https://onefootball.com/en/news/corinthians-title-wraps-up-brazils-2026-season-see-all-the-champions-43969292"
     },
     {
-      "title": "Maîtriser l’expérience premium sur Officiel",
-      "summary": "Je joue gros depuis des années, que ce soit sur les hippodromes ou lors des grands rendez-vous sportifs. La rapidité compte, mais la discrétion et le service personnalisé comptent encore plus. Quand o",
-      "source": "Sinhalanet.net",
-      "date": "Dec 15, 2026",
-      "image": "blog-images/news_8.jpg",
+      "title": "KING Trailer নিয়ে এত উন্মাদনা কেন? শাহরুখের Marketing Masterplan! #KINGTrailer #ShahRukhKhan #KING",
+      "summary": "KING Trailer নিয়ে এত উন্মাদনা কেন? শাহরুখের Marketing Masterplan! #KINGTrailer #ShahRukhKhan #KINGyoutube.com",
+      "source": "YouTube",
+      "date": "Dec 16, 2026",
+      "image": null,
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://www.sinhalanet.net/maitriser-l-experience-premium-sur-officiel-spinsy-ae22d947"
+      "url": "https://www.youtube.com/supported_browsers?next_url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DCO_5OlX5xj0"
     }
   ],
   "jobs": [
