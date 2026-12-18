@@ -1,12 +1,22 @@
 {
-  "updated": "2026-12-17T03:49:55.144Z",
+  "updated": "2026-12-18T03:04:45.156Z",
   "news": [
+    {
+      "title": "NBCUniversal Unveils New Targeting Capabilities for Advertisers",
+      "summary": "With a single campaign buy, advertisers can tap into NBCU's full fandom experience.",
+      "source": "Adweek",
+      "date": "Dec 16, 2026",
+      "image": "blog-images/news_0.png",
+      "category": "Industry News",
+      "emoji": "📰",
+      "url": "https://www.adweek.com/media/nbcuniversal-unveils-new-targeting-capabilities-for-advertisers/"
+    },
     {
       "title": "How Mattel is evolving from toymaker to entertainment company via fandom",
       "summary": "A brand-centric strategy seeks to better position the company as commerce and content converge, says Chief Commercial Officer Sanjay Luthra.",
       "source": "Marketing Dive",
       "date": "Dec 15, 2026",
-      "image": "blog-images/news_0.jpg",
+      "image": "blog-images/news_1.jpg",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.marketingdive.com/news/how-mattel-is-evolving-from-toymaker-to-entertainment-company-via-fandom/877188/"
@@ -16,7 +26,7 @@
       "summary": "Kotak Mahindra Bank plans to raise cybersecurity’s share of its technology budget to 20% from 10% as AI-powered cyberattacks threaten digital banking.",
       "source": "Bloomberg",
       "date": "Dec 15, 2026",
-      "image": "blog-images/news_1.jpg",
+      "image": "blog-images/news_2.jpg",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.bloomberg.com/news/articles/2026-12-15/kotak-mahindra-bank-to-double-cybersecurity-budget-share-as-ai-threats-rise"
@@ -26,7 +36,7 @@
       "summary": "Skydance has selected leaders for its enterprise product and tech team from Paramount and WBD. Read the full memo outlining the changes.",
       "source": "Business Insider",
       "date": "Dec 14, 2026",
-      "image": "blog-images/news_2.jpg",
+      "image": "blog-images/news_3.jpg",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.businessinsider.com/skydance-enterprise-product-tech-leadership-structure-paramount-wbd-david-ellison-2026-12"
@@ -36,7 +46,7 @@
       "summary": "John Halley will take on additional responsibilities as chief commercial officer in the revamp.",
       "source": "Adweek",
       "date": "Dec 14, 2026",
-      "image": "blog-images/news_3.png",
+      "image": "blog-images/news_4.png",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.adweek.com/media/clear-channel-outdoor-makes-senior-leadership-changes/"
@@ -46,50 +56,40 @@
       "summary": "Lowe’s Media Network will surpass $500 million this year.",
       "source": "Adweek",
       "date": "Dec 11, 2026",
-      "image": "blog-images/news_4.jpg",
+      "image": "blog-images/news_5.jpg",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.adweek.com/commerce/lowes-is-targeting-a-1-billion-ad-business/"
     },
     {
-      "title": "Why Ulta Beauty Is Leading With a Human AI Strategy ft. Kelly Mahoney",
-      "summary": "Plus, why TikTok Shop made more sense when Ulta stopped treating it like a distribution channel.",
-      "source": "Adweek",
-      "date": "Dec 11, 2026",
-      "image": "blog-images/news_5.png",
+      "title": "Top Review Management Platforms for Agencies Managing Client Reviews",
+      "summary": "Agencies that manage client reviews are under real pressure to deliver visible results without spending hours on manual tasks. The top review management platforms for agencies managing client reviews",
+      "source": "Designer-daily.com",
+      "date": "Dec 17, 2026",
+      "image": "blog-images/news_6.png",
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://www.adweek.com/brand-marketing/why-ulta-beauty-is-leading-with-a-human-ai-strategy-ft-kelly-mahoney/"
+      "url": "https://www.designer-daily.com/top-review-management-platforms-for-agencies-managing-client-reviews-260203"
     },
     {
-      "title": "Life360 Stock Drops 5% As Family Tracking App Maker Extends 44% Yearly Slump Amid Tech Sell",
-      "summary": "Life360 shares fell nearly 5% on the ASX amid a broad technology sell-off, extending a yearly decline of more than 40% despite growing users and upbeat analysts.",
-      "source": "Ibtimes.com.au",
-      "date": "Dec 16, 2026",
-      "image": "blog-images/news_6.jpg",
-      "category": "Industry News",
-      "emoji": "📰",
-      "url": "https://www.ibtimes.com.au/life360-shares-fall-tech-selloff-1880595"
-    },
-    {
-      "title": "Corinthians' title wraps up Brazil's 2026 season; see all the champions",
-      "summary": "2026 U-17 Super Cup trophy; Corinthians and Athletico-PR contested the titleCredits: Rafael Ribeiro/CBFCorinthians' U-17 Super Cup triumph on Tuesday night (15) brought the 2026 Brazilian football sea",
-      "source": "Onefootball.com",
-      "date": "Dec 16, 2026",
+      "title": "An Amazon for building supplies? Cavan start",
+      "summary": "Online marketplace quotesforit seeking €200,000 investment to expand into the UK",
+      "source": "The Irish Times",
+      "date": "Dec 17, 2026",
       "image": "blog-images/news_7.jpg",
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://onefootball.com/en/news/corinthians-title-wraps-up-brazils-2026-season-see-all-the-champions-43969292"
+      "url": "https://www.irishtimes.com/business/innovation/2026/12/17/an-amazon-for-building-supplies-cavan-start-up-targets-construction-market/"
     },
     {
-      "title": "KING Trailer নিয়ে এত উন্মাদনা কেন? শাহরুখের Marketing Masterplan! #KINGTrailer #ShahRukhKhan #KING",
-      "summary": "KING Trailer নিয়ে এত উন্মাদনা কেন? শাহরুখের Marketing Masterplan! #KINGTrailer #ShahRukhKhan #KINGyoutube.com",
-      "source": "YouTube",
-      "date": "Dec 16, 2026",
-      "image": null,
+      "title": "The Most Underrated Skill in the AI Era Is Knowing When to Say No",
+      "summary": "Use these questions to cut through AI-driven project overload and focus your team on the initiatives that actually move the business.",
+      "source": "Entrepreneur",
+      "date": "Dec 17, 2026",
+      "image": "blog-images/news_8.jpg",
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://www.youtube.com/supported_browsers?next_url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DCO_5OlX5xj0"
+      "url": "https://www.entrepreneur.com/business-news/the-most-underrated-skill-in-the-ai-era-knowing-when-to-say-no"
     }
   ],
   "jobs": [
