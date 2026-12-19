@@ -1,12 +1,22 @@
 {
-  "updated": "2026-12-18T03:04:45.156Z",
+  "updated": "2026-12-19T02:59:13.959Z",
   "news": [
+    {
+      "title": "Trump's White House has lost many of its highest",
+      "summary": "Some of the highest-paid staffers in the Trump White House have recently exited the administration. They all left behind six-figure salaries.",
+      "source": "Business Insider",
+      "date": "Dec 17, 2026",
+      "image": "blog-images/news_0.jpg",
+      "category": "Industry News",
+      "emoji": "📰",
+      "url": "https://www.businessinsider.com/trump-white-house-highest-paid-staffers-who-left"
+    },
     {
       "title": "NBCUniversal Unveils New Targeting Capabilities for Advertisers",
       "summary": "With a single campaign buy, advertisers can tap into NBCU's full fandom experience.",
       "source": "Adweek",
       "date": "Dec 16, 2026",
-      "image": "blog-images/news_0.png",
+      "image": "blog-images/news_1.png",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.adweek.com/media/nbcuniversal-unveils-new-targeting-capabilities-for-advertisers/"
@@ -16,7 +26,7 @@
       "summary": "A brand-centric strategy seeks to better position the company as commerce and content converge, says Chief Commercial Officer Sanjay Luthra.",
       "source": "Marketing Dive",
       "date": "Dec 15, 2026",
-      "image": "blog-images/news_1.jpg",
+      "image": "blog-images/news_2.jpg",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.marketingdive.com/news/how-mattel-is-evolving-from-toymaker-to-entertainment-company-via-fandom/877188/"
@@ -26,7 +36,7 @@
       "summary": "Kotak Mahindra Bank plans to raise cybersecurity’s share of its technology budget to 20% from 10% as AI-powered cyberattacks threaten digital banking.",
       "source": "Bloomberg",
       "date": "Dec 15, 2026",
-      "image": "blog-images/news_2.jpg",
+      "image": "blog-images/news_3.jpg",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.bloomberg.com/news/articles/2026-12-15/kotak-mahindra-bank-to-double-cybersecurity-budget-share-as-ai-threats-rise"
@@ -36,7 +46,7 @@
       "summary": "Skydance has selected leaders for its enterprise product and tech team from Paramount and WBD. Read the full memo outlining the changes.",
       "source": "Business Insider",
       "date": "Dec 14, 2026",
-      "image": "blog-images/news_3.jpg",
+      "image": "blog-images/news_4.jpg",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.businessinsider.com/skydance-enterprise-product-tech-leadership-structure-paramount-wbd-david-ellison-2026-12"
@@ -46,50 +56,40 @@
       "summary": "John Halley will take on additional responsibilities as chief commercial officer in the revamp.",
       "source": "Adweek",
       "date": "Dec 14, 2026",
-      "image": "blog-images/news_4.png",
+      "image": "blog-images/news_5.png",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.adweek.com/media/clear-channel-outdoor-makes-senior-leadership-changes/"
     },
     {
-      "title": "Lowe’s Is Targeting a $1 Billion Ad Business",
-      "summary": "Lowe’s Media Network will surpass $500 million this year.",
-      "source": "Adweek",
-      "date": "Dec 11, 2026",
-      "image": "blog-images/news_5.jpg",
+      "title": "Artistic Director – Long Wharf Theatre via TOC Arts Partners",
+      "summary": "Long Wharf Theatre in New Haven, Connecticut seeks its next Artistic Director.",
+      "source": "Artsjournal.com",
+      "date": "Dec 18, 2026",
+      "image": null,
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://www.adweek.com/commerce/lowes-is-targeting-a-1-billion-ad-business/"
+      "url": "https://www.artsjournal.com/2026/12/artistic-director-long-wharf-theatre-via-toc-arts-partners.html"
     },
     {
-      "title": "Top Review Management Platforms for Agencies Managing Client Reviews",
-      "summary": "Agencies that manage client reviews are under real pressure to deliver visible results without spending hours on manual tasks. The top review management platforms for agencies managing client reviews",
-      "source": "Designer-daily.com",
-      "date": "Dec 17, 2026",
-      "image": "blog-images/news_6.png",
-      "category": "Industry News",
-      "emoji": "📰",
-      "url": "https://www.designer-daily.com/top-review-management-platforms-for-agencies-managing-client-reviews-260203"
-    },
-    {
-      "title": "An Amazon for building supplies? Cavan start",
-      "summary": "Online marketplace quotesforit seeking €200,000 investment to expand into the UK",
-      "source": "The Irish Times",
-      "date": "Dec 17, 2026",
+      "title": "nubia Z90 leak reveals colors and specs, global launch date tipped",
+      "summary": "The nubia Z80 Ultra was announced in October 2025 and then went on sale in global markets a month later. Now, its successor may be close, as a couple of tipsters on X have leaked marketing material fo",
+      "source": "GSMArena.com",
+      "date": "Dec 18, 2026",
       "image": "blog-images/news_7.jpg",
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://www.irishtimes.com/business/innovation/2026/12/17/an-amazon-for-building-supplies-cavan-start-up-targets-construction-market/"
+      "url": "https://www.gsmarena.com/nubia_z90_leak_reveals_colors_and_specs_global_launch_date_tipped-news-75957.php"
     },
     {
-      "title": "The Most Underrated Skill in the AI Era Is Knowing When to Say No",
-      "summary": "Use these questions to cut through AI-driven project overload and focus your team on the initiatives that actually move the business.",
-      "source": "Entrepreneur",
-      "date": "Dec 17, 2026",
-      "image": "blog-images/news_8.jpg",
+      "title": "Content Marketing Explained: Traditional Ads vs Content + the TOFU, MOFU, BOFU Funnel",
+      "summary": "Content Marketing Explained: Traditional Ads vs Content + the TOFU, MOFU, BOFU Funnelyoutube.com",
+      "source": "YouTube",
+      "date": "Dec 18, 2026",
+      "image": null,
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://www.entrepreneur.com/business-news/the-most-underrated-skill-in-the-ai-era-knowing-when-to-say-no"
+      "url": "https://www.youtube.com/supported_browsers?next_url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DQo_7nQAyGEg"
     }
   ],
   "jobs": [
@@ -138,17 +138,5 @@
       "showSource": true
     }
   ],
-  "events": [
-    {
-      "title": "Bengaluru Tech Summit 2026 begins Nov 17 with theme ‘AI & Beyond’",
-      "summary": "The conference programme at BTS 2026 will unfold across 13 stages, covering technology, entrepreneurship, global partnerships and sustainability",
-      "source": "BusinessLine",
-      "date": "Nov 16, 2026",
-      "image": "blog-images/events_0.jpg",
-      "category": "Events",
-      "emoji": "🎪",
-      "url": "https://www.thehindubusinessline.com/info-tech/bengaluru-tech-summit-2026-begins-nov-17-with-theme-ai-beyond/article71707297.ece",
-      "location": "🌐 Online/Global"
-    }
-  ]
+  "events": []
 }
