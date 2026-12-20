@@ -1,12 +1,32 @@
 {
-  "updated": "2026-12-19T02:59:13.959Z",
+  "updated": "2026-12-20T02:44:35.632Z",
   "news": [
+    {
+      "title": "I toured Cathay Pacific's new JFK lounge. It has a rare perk offered at only a few airports worldwide.",
+      "summary": "Cathay Pacific's new lounge at JFK features shower suites, a noodle bar, and direct lounge-to-plane boarding. See inside.",
+      "source": "Business Insider",
+      "date": "Dec 18, 2026",
+      "image": "blog-images/news_0.jpg",
+      "category": "Industry News",
+      "emoji": "📰",
+      "url": "https://www.businessinsider.com/cathay-pacific-lounge-jfk-amenities-tour-2026-12"
+    },
+    {
+      "title": "6 Big Brand AI Hires From 2026: E.l.f., Target, Yum! & More",
+      "summary": "ADWEEK rounds up six of the year's biggest AI appointments across brands.",
+      "source": "Adweek",
+      "date": "Dec 18, 2026",
+      "image": "blog-images/news_1.png",
+      "category": "Industry News",
+      "emoji": "📰",
+      "url": "https://www.adweek.com/brand-marketing/6-big-brand-ai-hires-from-2026-elf-target-yum-more/"
+    },
     {
       "title": "Trump's White House has lost many of its highest",
       "summary": "Some of the highest-paid staffers in the Trump White House have recently exited the administration. They all left behind six-figure salaries.",
       "source": "Business Insider",
       "date": "Dec 17, 2026",
-      "image": "blog-images/news_0.jpg",
+      "image": "blog-images/news_2.jpg",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.businessinsider.com/trump-white-house-highest-paid-staffers-who-left"
@@ -16,7 +36,7 @@
       "summary": "With a single campaign buy, advertisers can tap into NBCU's full fandom experience.",
       "source": "Adweek",
       "date": "Dec 16, 2026",
-      "image": "blog-images/news_1.png",
+      "image": "blog-images/news_3.png",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.adweek.com/media/nbcuniversal-unveils-new-targeting-capabilities-for-advertisers/"
@@ -26,7 +46,7 @@
       "summary": "A brand-centric strategy seeks to better position the company as commerce and content converge, says Chief Commercial Officer Sanjay Luthra.",
       "source": "Marketing Dive",
       "date": "Dec 15, 2026",
-      "image": "blog-images/news_2.jpg",
+      "image": "blog-images/news_4.jpg",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.marketingdive.com/news/how-mattel-is-evolving-from-toymaker-to-entertainment-company-via-fandom/877188/"
@@ -36,60 +56,40 @@
       "summary": "Kotak Mahindra Bank plans to raise cybersecurity’s share of its technology budget to 20% from 10% as AI-powered cyberattacks threaten digital banking.",
       "source": "Bloomberg",
       "date": "Dec 15, 2026",
-      "image": "blog-images/news_3.jpg",
+      "image": "blog-images/news_5.jpg",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.bloomberg.com/news/articles/2026-12-15/kotak-mahindra-bank-to-double-cybersecurity-budget-share-as-ai-threats-rise"
     },
     {
-      "title": "Read the memo showing the leaders running Skydance's enterprise product and tech teams — and who is out",
-      "summary": "Skydance has selected leaders for its enterprise product and tech team from Paramount and WBD. Read the full memo outlining the changes.",
-      "source": "Business Insider",
-      "date": "Dec 14, 2026",
-      "image": "blog-images/news_4.jpg",
-      "category": "Industry News",
-      "emoji": "📰",
-      "url": "https://www.businessinsider.com/skydance-enterprise-product-tech-leadership-structure-paramount-wbd-david-ellison-2026-12"
-    },
-    {
-      "title": "Clear Channel Outdoor Makes Senior Leadership Changes",
-      "summary": "John Halley will take on additional responsibilities as chief commercial officer in the revamp.",
-      "source": "Adweek",
-      "date": "Dec 14, 2026",
-      "image": "blog-images/news_5.png",
-      "category": "Industry News",
-      "emoji": "📰",
-      "url": "https://www.adweek.com/media/clear-channel-outdoor-makes-senior-leadership-changes/"
-    },
-    {
-      "title": "Artistic Director – Long Wharf Theatre via TOC Arts Partners",
-      "summary": "Long Wharf Theatre in New Haven, Connecticut seeks its next Artistic Director.",
-      "source": "Artsjournal.com",
-      "date": "Dec 18, 2026",
+      "title": "Best Digital Marketing Institute in Delhi",
+      "summary": "Best Digital Marketing Institute in Delhi | Google Ads Ad Rank & Keyword Planner 18 Decyoutube.com",
+      "source": "YouTube",
+      "date": "Dec 19, 2026",
       "image": null,
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://www.artsjournal.com/2026/12/artistic-director-long-wharf-theatre-via-toc-arts-partners.html"
+      "url": "https://www.youtube.com/supported_browsers?next_url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DsqGYNyavJL8"
     },
     {
-      "title": "nubia Z90 leak reveals colors and specs, global launch date tipped",
-      "summary": "The nubia Z80 Ultra was announced in October 2025 and then went on sale in global markets a month later. Now, its successor may be close, as a couple of tipsters on X have leaked marketing material fo",
-      "source": "GSMArena.com",
-      "date": "Dec 18, 2026",
+      "title": "US sanctions two Indian companies, three executives over Iran oil trade",
+      "summary": "The US has imposed sanctions on an India-based customs broker and a shipping agent and associated officials for facilitating trade in Iranian petroleum products.\nTuticorin-based Aacen Shipping Agencie",
+      "source": "Business Standard",
+      "date": "Dec 19, 2026",
       "image": "blog-images/news_7.jpg",
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://www.gsmarena.com/nubia_z90_leak_reveals_colors_and_specs_global_launch_date_tipped-news-75957.php"
+      "url": "https://www.business-standard.com/companies/news/us-sanctions-two-indian-companies-three-executives-over-iran-oil-trade-126121900060_1.html"
     },
     {
-      "title": "Content Marketing Explained: Traditional Ads vs Content + the TOFU, MOFU, BOFU Funnel",
-      "summary": "Content Marketing Explained: Traditional Ads vs Content + the TOFU, MOFU, BOFU Funnelyoutube.com",
-      "source": "YouTube",
-      "date": "Dec 18, 2026",
+      "title": "TENFOLD COLLECTIVE, BOUTIQUE — Migrate Marketing",
+      "summary": "TENFOLD COLLECTIVE, BOUTIQUE — Migrate Marketingmeetmigrate.com",
+      "source": "Meetmigrate.com",
+      "date": "Dec 19, 2026",
       "image": null,
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://www.youtube.com/supported_browsers?next_url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DQo_7nQAyGEg"
+      "url": "https://www.meetmigrate.com/design-portfolio/tenfoldcollective"
     }
   ],
   "jobs": [
@@ -138,5 +138,17 @@
       "showSource": true
     }
   ],
-  "events": []
+  "events": [
+    {
+      "title": "The 2027 Travel Megatrends: AI, Affordability and What’s Next",
+      "summary": "Sarah Kopit is joined by Skift Managing Editor Lex Harris to break down the travel trends shaping 2027, from AI and the growing importance of trust to rising travel costs, creator-led content, and the",
+      "source": "Skift",
+      "date": "Dec 18, 2026",
+      "image": "blog-images/events_0.png",
+      "category": "Events",
+      "emoji": "🎪",
+      "url": "https://skift.com/2026/12/18/the-2027-travel-megatrends-ai-affordability-and-whats-next/",
+      "location": "🌍 Global"
+    }
+  ]
 }
