@@ -1,12 +1,22 @@
 {
-  "updated": "2026-12-20T02:44:35.632Z",
+  "updated": "2026-12-21T02:59:55.520Z",
   "news": [
+    {
+      "title": "Bitcoin paper losses top $400 billion after painful rout",
+      "summary": "Some market participants warn that growing pressure on these investors could trigger a wave of capitulation, pushing Bitcoin even lower after this year’s decline of almost 50%",
+      "source": "Bloomberg",
+      "date": "Dec 19, 2026",
+      "image": "blog-images/news_0.jpg",
+      "category": "Industry News",
+      "emoji": "📰",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/bitcoin-paper-losses-top-400-billion-after-painful-rout"
+    },
     {
       "title": "I toured Cathay Pacific's new JFK lounge. It has a rare perk offered at only a few airports worldwide.",
       "summary": "Cathay Pacific's new lounge at JFK features shower suites, a noodle bar, and direct lounge-to-plane boarding. See inside.",
       "source": "Business Insider",
       "date": "Dec 18, 2026",
-      "image": "blog-images/news_0.jpg",
+      "image": "blog-images/news_1.jpg",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.businessinsider.com/cathay-pacific-lounge-jfk-amenities-tour-2026-12"
@@ -16,7 +26,7 @@
       "summary": "ADWEEK rounds up six of the year's biggest AI appointments across brands.",
       "source": "Adweek",
       "date": "Dec 18, 2026",
-      "image": "blog-images/news_1.png",
+      "image": "blog-images/news_2.png",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.adweek.com/brand-marketing/6-big-brand-ai-hires-from-2026-elf-target-yum-more/"
@@ -26,7 +36,7 @@
       "summary": "Some of the highest-paid staffers in the Trump White House have recently exited the administration. They all left behind six-figure salaries.",
       "source": "Business Insider",
       "date": "Dec 17, 2026",
-      "image": "blog-images/news_2.jpg",
+      "image": "blog-images/news_3.jpg",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.businessinsider.com/trump-white-house-highest-paid-staffers-who-left"
@@ -36,7 +46,7 @@
       "summary": "With a single campaign buy, advertisers can tap into NBCU's full fandom experience.",
       "source": "Adweek",
       "date": "Dec 16, 2026",
-      "image": "blog-images/news_3.png",
+      "image": "blog-images/news_4.png",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.adweek.com/media/nbcuniversal-unveils-new-targeting-capabilities-for-advertisers/"
@@ -46,50 +56,40 @@
       "summary": "A brand-centric strategy seeks to better position the company as commerce and content converge, says Chief Commercial Officer Sanjay Luthra.",
       "source": "Marketing Dive",
       "date": "Dec 15, 2026",
-      "image": "blog-images/news_4.jpg",
+      "image": "blog-images/news_5.jpg",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.marketingdive.com/news/how-mattel-is-evolving-from-toymaker-to-entertainment-company-via-fandom/877188/"
     },
     {
-      "title": "Kotak Bank to double cybersecurity spending share to 20% of technology budget",
-      "summary": "Kotak Mahindra Bank plans to raise cybersecurity’s share of its technology budget to 20% from 10% as AI-powered cyberattacks threaten digital banking.",
-      "source": "Bloomberg",
-      "date": "Dec 15, 2026",
-      "image": "blog-images/news_5.jpg",
+      "title": "OpenAI Launches ChatGPT for Marketing Plugin",
+      "summary": "OpenAI has introduced the ChatGPT for Marketing plugin, integrating Canva, Figma, HubSpot, and RunwayML directly into ChatGPT workflows for campaign.",
+      "source": "Helloaihub.tech",
+      "date": "Dec 20, 2026",
+      "image": "blog-images/news_6.png",
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/kotak-mahindra-bank-to-double-cybersecurity-budget-share-as-ai-threats-rise"
+      "url": "https://www.helloaihub.tech/news/chatgpt-for-marketing-plugin-canva-figma-hubspot-december-2026"
     },
     {
-      "title": "Best Digital Marketing Institute in Delhi",
-      "summary": "Best Digital Marketing Institute in Delhi | Google Ads Ad Rank & Keyword Planner 18 Decyoutube.com",
-      "source": "YouTube",
-      "date": "Dec 19, 2026",
-      "image": null,
-      "category": "Industry News",
-      "emoji": "📰",
-      "url": "https://www.youtube.com/supported_browsers?next_url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DsqGYNyavJL8"
-    },
-    {
-      "title": "US sanctions two Indian companies, three executives over Iran oil trade",
-      "summary": "The US has imposed sanctions on an India-based customs broker and a shipping agent and associated officials for facilitating trade in Iranian petroleum products.\nTuticorin-based Aacen Shipping Agencie",
-      "source": "Business Standard",
-      "date": "Dec 19, 2026",
+      "title": "India Sets 2032 Goal for 200 Chip Design Firms Under Semicon 2.0",
+      "summary": "Union Minister Ashwini Vaishnaw unveiled the design roadmap for India's ₹1.28 lakh crore Semicon 2.0, adding VC co-investment, OCI eligibility, and strict vetting.\nThe post India Sets 2032 Goal for 20",
+      "source": "Trak.in",
+      "date": "Dec 20, 2026",
       "image": "blog-images/news_7.jpg",
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://www.business-standard.com/companies/news/us-sanctions-two-indian-companies-three-executives-over-iran-oil-trade-126121900060_1.html"
+      "url": "https://trak.in/stories/india-targets-200-semiconductor-design-firms-2032-semicon-2/"
     },
     {
-      "title": "TENFOLD COLLECTIVE, BOUTIQUE — Migrate Marketing",
-      "summary": "TENFOLD COLLECTIVE, BOUTIQUE — Migrate Marketingmeetmigrate.com",
-      "source": "Meetmigrate.com",
-      "date": "Dec 19, 2026",
+      "title": "sfdb",
+      "summary": "Lint Snowflake SQL for silent semantic diffs on Databricks. Built for dbt migration teams.",
+      "source": "Pypi.org",
+      "date": "Dec 20, 2026",
       "image": null,
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://www.meetmigrate.com/design-portfolio/tenfoldcollective"
+      "url": "https://pypi.org/project/sfdb-lint/"
     }
   ],
   "jobs": [
