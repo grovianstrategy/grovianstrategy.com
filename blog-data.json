@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T02:59:55.520Z",
+  "updated": "2026-12-22T04:46:11.075Z",
   "news": [
     {
       "title": "Bitcoin paper losses top $400 billion after painful rout",
@@ -62,34 +62,34 @@
       "url": "https://www.marketingdive.com/news/how-mattel-is-evolving-from-toymaker-to-entertainment-company-via-fandom/877188/"
     },
     {
-      "title": "OpenAI Launches ChatGPT for Marketing Plugin",
-      "summary": "OpenAI has introduced the ChatGPT for Marketing plugin, integrating Canva, Figma, HubSpot, and RunwayML directly into ChatGPT workflows for campaign.",
-      "source": "Helloaihub.tech",
-      "date": "Dec 20, 2026",
+      "title": "My 2026 Wrapped (Marketing Edition)",
+      "summary": "The marketing trends and campaigns that defined 2026, from nostalgia and whimsy to hi-fi video, IRL pop-ups and Rare Beauty's Delena reunion.",
+      "source": "Substack.com",
+      "date": "Dec 21, 2026",
       "image": "blog-images/news_6.png",
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://www.helloaihub.tech/news/chatgpt-for-marketing-plugin-canva-figma-hubspot-december-2026"
+      "url": "https://behindthebriefs.substack.com/p/my-2026-wrapped-marketing-edition"
     },
     {
-      "title": "India Sets 2032 Goal for 200 Chip Design Firms Under Semicon 2.0",
-      "summary": "Union Minister Ashwini Vaishnaw unveiled the design roadmap for India's ₹1.28 lakh crore Semicon 2.0, adding VC co-investment, OCI eligibility, and strict vetting.\nThe post India Sets 2032 Goal for 20",
-      "source": "Trak.in",
-      "date": "Dec 20, 2026",
+      "title": "Frankie Valli death: Lead singer of The Four Seasons, dies aged 92",
+      "summary": "Frankie Valli, lead singer of the legendary vocal group The Four Seasons, has died. He was 92.",
+      "source": "Nine",
+      "date": "Dec 21, 2026",
       "image": "blog-images/news_7.jpg",
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://trak.in/stories/india-targets-200-semiconductor-design-firms-2032-semicon-2/"
+      "url": "https://www.nine.com.au/entertainment/celebrity/frankie-valli-lead-singer-of-the-four-seasons-dies-aged-92-20261221-p61o14.html"
     },
     {
-      "title": "sfdb",
-      "summary": "Lint Snowflake SQL for silent semantic diffs on Databricks. Built for dbt migration teams.",
-      "source": "Pypi.org",
-      "date": "Dec 20, 2026",
-      "image": null,
+      "title": "Using AI for your finances? Tread with care",
+      "summary": "As AI evolves, its applications and potential risks are still not fully known and hence it is best to proceed with caution. Here are some ways AI can help manage your money, and where you should be pr",
+      "source": "Livemint",
+      "date": "Dec 21, 2026",
+      "image": "blog-images/news_8.jpg",
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://pypi.org/project/sfdb-lint/"
+      "url": "https://www.livemint.com/money/personal-finance/ai-tools-chatgpt-gemini-for-personal-finance-11797754922081.html"
     }
   ],
   "jobs": [
@@ -144,7 +144,7 @@
       "summary": "Sarah Kopit is joined by Skift Managing Editor Lex Harris to break down the travel trends shaping 2027, from AI and the growing importance of trust to rising travel costs, creator-led content, and the",
       "source": "Skift",
       "date": "Dec 18, 2026",
-      "image": "blog-images/events_0.png",
+      "image": "blog-images/events_0.jpg",
       "category": "Events",
       "emoji": "🎪",
       "url": "https://skift.com/2026/12/18/the-2027-travel-megatrends-ai-affordability-and-whats-next/",
