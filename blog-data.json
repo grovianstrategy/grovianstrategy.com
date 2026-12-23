@@ -1,12 +1,22 @@
 {
-  "updated": "2026-12-22T04:46:11.075Z",
+  "updated": "2026-12-23T03:56:40.067Z",
   "news": [
+    {
+      "title": "CNN Underscored Receives Early Present During Holiday Season",
+      "summary": "Propelling CNN Underscored’s success were a refreshed editorial strategy and a first-ever Cyber Monday livestream.",
+      "source": "Adweek",
+      "date": "Dec 21, 2026",
+      "image": "blog-images/news_0.png",
+      "category": "Industry News",
+      "emoji": "📰",
+      "url": "https://www.adweek.com/commerce/cnn-underscored-receives-early-present-during-holiday-season/"
+    },
     {
       "title": "Bitcoin paper losses top $400 billion after painful rout",
       "summary": "Some market participants warn that growing pressure on these investors could trigger a wave of capitulation, pushing Bitcoin even lower after this year’s decline of almost 50%",
       "source": "Bloomberg",
       "date": "Dec 19, 2026",
-      "image": "blog-images/news_0.jpg",
+      "image": "blog-images/news_1.jpg",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.bloomberg.com/news/articles/2026-12-18/bitcoin-paper-losses-top-400-billion-after-painful-rout"
@@ -16,7 +26,7 @@
       "summary": "Cathay Pacific's new lounge at JFK features shower suites, a noodle bar, and direct lounge-to-plane boarding. See inside.",
       "source": "Business Insider",
       "date": "Dec 18, 2026",
-      "image": "blog-images/news_1.jpg",
+      "image": "blog-images/news_2.jpg",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.businessinsider.com/cathay-pacific-lounge-jfk-amenities-tour-2026-12"
@@ -26,7 +36,7 @@
       "summary": "ADWEEK rounds up six of the year's biggest AI appointments across brands.",
       "source": "Adweek",
       "date": "Dec 18, 2026",
-      "image": "blog-images/news_2.png",
+      "image": "blog-images/news_3.png",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.adweek.com/brand-marketing/6-big-brand-ai-hires-from-2026-elf-target-yum-more/"
@@ -36,7 +46,7 @@
       "summary": "Some of the highest-paid staffers in the Trump White House have recently exited the administration. They all left behind six-figure salaries.",
       "source": "Business Insider",
       "date": "Dec 17, 2026",
-      "image": "blog-images/news_3.jpg",
+      "image": "blog-images/news_4.jpg",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.businessinsider.com/trump-white-house-highest-paid-staffers-who-left"
@@ -46,59 +56,60 @@
       "summary": "With a single campaign buy, advertisers can tap into NBCU's full fandom experience.",
       "source": "Adweek",
       "date": "Dec 16, 2026",
-      "image": "blog-images/news_4.png",
+      "image": "blog-images/news_5.png",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.adweek.com/media/nbcuniversal-unveils-new-targeting-capabilities-for-advertisers/"
     },
     {
-      "title": "How Mattel is evolving from toymaker to entertainment company via fandom",
-      "summary": "A brand-centric strategy seeks to better position the company as commerce and content converge, says Chief Commercial Officer Sanjay Luthra.",
-      "source": "Marketing Dive",
-      "date": "Dec 15, 2026",
-      "image": "blog-images/news_5.jpg",
-      "category": "Industry News",
-      "emoji": "📰",
-      "url": "https://www.marketingdive.com/news/how-mattel-is-evolving-from-toymaker-to-entertainment-company-via-fandom/877188/"
-    },
-    {
-      "title": "My 2026 Wrapped (Marketing Edition)",
-      "summary": "The marketing trends and campaigns that defined 2026, from nostalgia and whimsy to hi-fi video, IRL pop-ups and Rare Beauty's Delena reunion.",
-      "source": "Substack.com",
-      "date": "Dec 21, 2026",
+      "title": "Total Metals Announces Closing of Second Tranche of Non",
+      "summary": "TORONTO, Dec. 21, 2026 (GLOBE NEWSWIRE) -- Total Metals Corp. (“Total Metals” or the “Company”) (TSX-V: TT) (OTCQB: TTTMF) (FSE: O4N) is pleased to",
+      "source": "Biztoc.com",
+      "date": "Dec 22, 2026",
       "image": "blog-images/news_6.png",
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://behindthebriefs.substack.com/p/my-2026-wrapped-marketing-edition"
+      "url": "https://biztoc.com/x/de49a5ee44cd3c3d"
     },
     {
-      "title": "Frankie Valli death: Lead singer of The Four Seasons, dies aged 92",
-      "summary": "Frankie Valli, lead singer of the legendary vocal group The Four Seasons, has died. He was 92.",
-      "source": "Nine",
-      "date": "Dec 21, 2026",
-      "image": "blog-images/news_7.jpg",
+      "title": "Tenured – Lets your AI agent find current specialist recommendations, with sources",
+      "summary": "Click to read the full article.",
+      "source": "Betalist.com",
+      "date": "Dec 22, 2026",
+      "image": null,
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://www.nine.com.au/entertainment/celebrity/frankie-valli-lead-singer-of-the-four-seasons-dies-aged-92-20261221-p61o14.html"
+      "url": "https://betalist.com/startups/tenured?utm_campaign=startup-213581&utm_medium=atom&utm_source=newsfeed"
     },
     {
-      "title": "Using AI for your finances? Tread with care",
-      "summary": "As AI evolves, its applications and potential risks are still not fully known and hence it is best to proceed with caution. Here are some ways AI can help manage your money, and where you should be pr",
-      "source": "Livemint",
-      "date": "Dec 21, 2026",
-      "image": "blog-images/news_8.jpg",
+      "title": "Time To Do Something Different With Christmas Buyers",
+      "summary": "Database Marketing, Data Mining, Analytics, Big Data, Forecasting, Segmentation, Predictive Modeling, Measurement, Catalog, Business",
+      "source": "Minethatdata.com",
+      "date": "Dec 22, 2026",
+      "image": "blog-images/news_8.png",
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://www.livemint.com/money/personal-finance/ai-tools-chatgpt-gemini-for-personal-finance-11797754922081.html"
+      "url": "https://blog.minethatdata.com/2026/12/time-to-do-something-different-with.html"
     }
   ],
   "jobs": [
+    {
+      "title": "The Top 10 Marketing Lessons I Learned in 2026",
+      "summary": "What a year of change. What a year of learning! Here are the top 10 marketing lessons I'm taking out of 2026.\nThe post The Top 10 Marketing Lessons I Learned in 2026 appeared first on Schaefer Marketi",
+      "source": "Businessesgrow.com",
+      "date": "Dec 21, 2026",
+      "image": "blog-images/jobs_0.jpg",
+      "category": "Jobs",
+      "emoji": "💼",
+      "url": "https://businessesgrow.com/2026/12/21/marketing-lessons-2/",
+      "showSource": true
+    },
     {
       "title": "How to Choose a Marketing Agency in Miami",
       "summary": "How to choose a marketing agency in Miami: what it costs, what to ask, what Google says you must be told and the red flags that should end the talk.",
       "source": "Davidmbitton.com",
       "date": "Dec 14, 2026",
-      "image": "blog-images/jobs_0.jpg",
+      "image": "blog-images/jobs_1.jpg",
       "category": "Jobs",
       "emoji": "💼",
       "url": "https://www.davidmbitton.com/blog/how-to-choose-a-marketing-agency-in-miami/",
@@ -120,10 +131,21 @@
       "summary": "Artificial intelligence is creating a new wave of marketing agencies. Here's a list of the best AI marketing agency ideas and companies of 2027.",
       "source": "Assembly.com",
       "date": "Dec 7, 2026",
-      "image": "blog-images/jobs_2.jpg",
+      "image": "blog-images/jobs_3.jpg",
       "category": "Jobs",
       "emoji": "💼",
       "url": "https://assembly.com/blog/ai-marketing-agency",
+      "showSource": true
+    },
+    {
+      "title": "Job seekers are tired of hearing your bad advice: It’s ‘oblivious to the realities of the current market’",
+      "summary": "We asked job seekers of the internet about the worst advice they're hearing to get hired. The responses poured in.",
+      "source": "CNBC",
+      "date": "Dec 21, 2026",
+      "image": "blog-images/jobs_4.jpg",
+      "category": "Jobs",
+      "emoji": "💼",
+      "url": "https://www.cnbc.com/make-it/2026/12/21/job-search-advice-job-seekers-are-tired-of-hiring.html",
       "showSource": true
     },
     {
@@ -131,7 +153,7 @@
       "summary": "Every 2027 social media holiday in one calendar: national holidays, cultural events and quirky days, with post ideas for each. Updated for 2027.",
       "source": "Buffer.com",
       "date": "Dec 7, 2026",
-      "image": "blog-images/jobs_3.png",
+      "image": "blog-images/jobs_5.png",
       "category": "Jobs",
       "emoji": "💼",
       "url": "https://buffer.com/resources/social-media-holidays/",
