@@ -1,12 +1,32 @@
 {
-  "updated": "2026-12-30T04:01:32.085Z",
+  "updated": "2026-12-31T04:13:27.939Z",
   "news": [
+    {
+      "title": "I was laid off in 2022 and struggled to find a full",
+      "summary": "Jasely Molina changed her job search strategy after back-to-back rejections on LinkedIn. Offering consultations became her solution.",
+      "source": "Business Insider",
+      "date": "Dec 29, 2026",
+      "image": "blog-images/news_0.jpg",
+      "category": "Industry News",
+      "emoji": "📰",
+      "url": "https://www.businessinsider.com/laid-off-job-search-linkedin-strategy-freelance-consulting-2026-12"
+    },
+    {
+      "title": "13 Execs on How AI Will Change TV in 2027",
+      "summary": "AI will bring efficiency and maybe some viewer-friendly capabilities, but also plenty of doubts.",
+      "source": "Adweek",
+      "date": "Dec 29, 2026",
+      "image": "blog-images/news_1.jpg",
+      "category": "Industry News",
+      "emoji": "📰",
+      "url": "https://www.adweek.com/convergent-tv/how-experts-see-ai-reshaping-the-tv-industry-in-2027/"
+    },
     {
       "title": "7 Agency Deals That Mattered in 2026",
       "summary": "From Publicis’ data play to a creator economy land grab, these moves reshaped the agency world this year.",
       "source": "Adweek",
       "date": "Dec 28, 2026",
-      "image": "blog-images/news_0.png",
+      "image": "blog-images/news_2.png",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.adweek.com/agencies/7-agency-deals-that-mattered-in-2026/"
@@ -16,7 +36,7 @@
       "summary": "Zoro Marketing and Technology DWC-LLC Appoints Ammar Towir as Chief Executive Officerbusinessinsider.com",
       "source": "Business Insider",
       "date": "Dec 24, 2026",
-      "image": "blog-images/news_1.png",
+      "image": "blog-images/news_3.png",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://markets.businessinsider.com/release/330257/zoro-marketing-and-technology-dwcllc-appoints-ammar-towir-as-chief-executive-officer-plgkmq"
@@ -26,7 +46,7 @@
       "summary": "Why pharma needs to rethink personalization, content, and the patient journey.",
       "source": "Adweek",
       "date": "Dec 22, 2026",
-      "image": "blog-images/news_2.jpg",
+      "image": "blog-images/news_4.jpg",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.adweek.com/brand-marketing/bridging-the-healthcare-marketing-divide-through-omnichannel-strategy/"
@@ -36,60 +56,40 @@
       "summary": "ADWEEK looks back on the top marketer moves that defined the year.",
       "source": "Adweek",
       "date": "Dec 22, 2026",
-      "image": "blog-images/news_3.png",
+      "image": "blog-images/news_5.png",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.adweek.com/brand-marketing/31-big-cmo-moves-from-2026-amex-openai-mcdonalds-unilever-and-more/"
     },
     {
-      "title": "CNN Underscored Receives Early Present During Holiday Season",
-      "summary": "Propelling CNN Underscored’s success were a refreshed editorial strategy and a first-ever Cyber Monday livestream.",
-      "source": "Adweek",
-      "date": "Dec 21, 2026",
-      "image": "blog-images/news_4.png",
-      "category": "Industry News",
-      "emoji": "📰",
-      "url": "https://www.adweek.com/commerce/cnn-underscored-receives-early-present-during-holiday-season/"
-    },
-    {
-      "title": "Bitcoin paper losses top $400 billion after painful rout",
-      "summary": "Some market participants warn that growing pressure on these investors could trigger a wave of capitulation, pushing Bitcoin even lower after this year’s decline of almost 50%",
-      "source": "Bloomberg",
-      "date": "Dec 19, 2026",
-      "image": "blog-images/news_5.jpg",
-      "category": "Industry News",
-      "emoji": "📰",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-18/bitcoin-paper-losses-top-400-billion-after-painful-rout"
-    },
-    {
-      "title": "Marketing Agency & Services M&A Roundup: Dec 1",
-      "summary": "43 transactions across 12 countries. Omnicom, WPP and Future plc all turn sellers. Stagwell buys twice in a week. A bidding war breaks out for Harte Hanks. France posts five deals. All this and more.",
-      "source": "Substack.com",
-      "date": "Dec 29, 2026",
+      "title": "Letitia Wright’s Black Panther 3 Update Will Have Shuri Fans Worried",
+      "summary": "Letitia Wright in marketing photo for Avengers: Doomsday. (Marvel Studios)\n\nFor me, the big announcement at Comic-Con International: San Diego this year was that a third Black Panther movie was on tra",
+      "source": "ComicBook.com",
+      "date": "Dec 30, 2026",
       "image": "blog-images/news_6.jpg",
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://founderperspective.substack.com/p/marketing-agency-and-services-m-and-fbd/comments"
+      "url": "https://comicbook.com/movies/news/letitia-wrights-black-panther-3-update-will-have-shuri-fans-worried/"
     },
     {
-      "title": "PTE Request for FacturRail E",
-      "summary": "Hello German Polyglots team, I am the plugin author of FacturRail E-Invoices for WooCommerce (`facturrail`) and would like to request PTE permissions for `@frankzybric` for both `#de_DE` and `#de_DE_f",
-      "source": "Wordpress.org",
-      "date": "Dec 29, 2026",
-      "image": "blog-images/news_7.png",
+      "title": "WHAT A SHAME: Trump",
+      "summary": "Robert De Niro, an actor once admired by millions but now better known for his incurable case of Trump Derangement Syndrome, has a new movie out and it's tanking at the box office.\nThe post WHAT A SHA",
+      "source": "Thegatewaypundit.com",
+      "date": "Dec 30, 2026",
+      "image": "blog-images/news_7.jpg",
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://make.wordpress.org/polyglots/2026/12/29/pte-request-for-facturrail-e-invoices-for-woocommerce-facturrail/"
+      "url": "https://www.thegatewaypundit.com/2026/12/what-shame-trump-deranged-robert-de-niros-newest/"
     },
     {
-      "title": "Stalled growth and soaring costs reportedly threaten OpenAI’s $1T IPO plan",
-      "summary": "Prospective investors in OpenAI Group PBC’s initial public offering are reportedly having second thoughts about the idea amid concerns that its revenue simply doesn’t justify its proposed valuation, a",
-      "source": "SiliconANGLE News",
-      "date": "Dec 29, 2026",
+      "title": "Dolphin Entertainment (DLPN) Stock Price, Quote & News",
+      "summary": "Dolphin Entertainment (DLPN) stock price today, live quote, chart, earnings, analyst ratings and news.",
+      "source": "Quotelinks.com",
+      "date": "Dec 30, 2026",
       "image": "blog-images/news_8.png",
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://siliconangle.com/2026/12/28/stalled-growth-and-soaring-costs-reportedly-threaten-openais-1t-ipo-plan/"
+      "url": "https://www.quotelinks.com/stocks/dlpn.html"
     }
   ],
   "jobs": [
@@ -162,11 +162,22 @@
   ],
   "events": [
     {
+      "title": "6 Marketing Conferences in Phoenix and Scottsdale for 2027",
+      "summary": "Compare 6 marketing conferences in Phoenix and Scottsdale in 2027 by price, audience and refund rules, and see whether a big summit or a retreat fits you.",
+      "source": "Syncgtm.com",
+      "date": "Dec 29, 2026",
+      "image": "blog-images/events_0.jpg",
+      "category": "Events",
+      "emoji": "🎪",
+      "url": "https://syncgtm.com/blog/marketing-conferences-in-phoenix",
+      "location": "🌍 Global"
+    },
+    {
       "title": "The 2027 Travel Megatrends: AI, Affordability and What’s Next",
       "summary": "Sarah Kopit is joined by Skift Managing Editor Lex Harris to break down the travel trends shaping 2027, from AI and the growing importance of trust to rising travel costs, creator-led content, and the",
       "source": "Skift",
       "date": "Dec 18, 2026",
-      "image": "blog-images/events_0.png",
+      "image": "blog-images/events_1.png",
       "category": "Events",
       "emoji": "🎪",
       "url": "https://skift.com/2026/12/18/the-2027-travel-megatrends-ai-affordability-and-whats-next/",
