@@ -1,6 +1,16 @@
 {
-  "updated": "2027-01-01T04:31:40.351Z",
+  "updated": "2027-01-02T03:58:14.670Z",
   "news": [
+    {
+      "title": "The AI graveyard: a running list of projects and startups that didn't make it",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "source": "TechCrunch",
+      "date": "Dec 31, 2026",
+      "image": null,
+      "category": "Industry News",
+      "emoji": "📰",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+    },
     {
       "title": "The worst hacks, breaches, and cyberattacks of 2026",
       "summary": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.",
@@ -16,7 +26,7 @@
       "summary": "Jasely Molina changed her job search strategy after back-to-back rejections on LinkedIn. Offering consultations became her solution.",
       "source": "Business Insider",
       "date": "Dec 29, 2026",
-      "image": "blog-images/news_1.jpg",
+      "image": "blog-images/news_2.jpg",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.businessinsider.com/laid-off-job-search-linkedin-strategy-freelance-consulting-2026-12"
@@ -26,7 +36,7 @@
       "summary": "AI will bring efficiency and maybe some viewer-friendly capabilities, but also plenty of doubts.",
       "source": "Adweek",
       "date": "Dec 29, 2026",
-      "image": "blog-images/news_2.jpg",
+      "image": "blog-images/news_3.jpg",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.adweek.com/convergent-tv/how-experts-see-ai-reshaping-the-tv-industry-in-2027/"
@@ -36,7 +46,7 @@
       "summary": "From Publicis’ data play to a creator economy land grab, these moves reshaped the agency world this year.",
       "source": "Adweek",
       "date": "Dec 28, 2026",
-      "image": "blog-images/news_3.png",
+      "image": "blog-images/news_4.png",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://www.adweek.com/agencies/7-agency-deals-that-mattered-in-2026/"
@@ -46,50 +56,40 @@
       "summary": "Zoro Marketing and Technology DWC-LLC Appoints Ammar Towir as Chief Executive Officerbusinessinsider.com",
       "source": "Business Insider",
       "date": "Dec 24, 2026",
-      "image": "blog-images/news_4.png",
+      "image": "blog-images/news_5.png",
       "category": "Industry News",
       "emoji": "📰",
       "url": "https://markets.businessinsider.com/release/330257/zoro-marketing-and-technology-dwcllc-appoints-ammar-towir-as-chief-executive-officer-plgkmq"
     },
     {
-      "title": "Bridging the Healthcare Marketing Divide Through Omnichannel Strategy",
-      "summary": "Why pharma needs to rethink personalization, content, and the patient journey.",
-      "source": "Adweek",
-      "date": "Dec 22, 2026",
-      "image": "blog-images/news_5.jpg",
-      "category": "Industry News",
-      "emoji": "📰",
-      "url": "https://www.adweek.com/brand-marketing/bridging-the-healthcare-marketing-divide-through-omnichannel-strategy/"
-    },
-    {
-      "title": "IndusInd Bank names Hitesh Chaudhari as VP – Marketing, Head of Consumer & Market Insights",
-      "summary": "IndusInd Bank names Hitesh Chaudhari as VP – Marketing, Head of Consumer & Market Insightssubstack.com",
-      "source": "Substack.com",
-      "date": "Dec 31, 2026",
+      "title": "Jeremiah Smith Gets New Projection on Ohio State Return Chances",
+      "summary": "Wideout Jeremiah Smith received a new projection regarding his chances to return to the Ohio State Buckeyes football team next season. The post Jeremiah Smith Gets New Projection on Ohio State Return",
+      "source": "Heavy.com",
+      "date": "Jan 1, 2027",
       "image": "blog-images/news_6.jpg",
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://exchange4media.substack.com/p/indusind-bank-names-hitesh-chaudhari"
+      "url": "https://heavy.com/sports/college-football/ohio-state-buckeyes/jeremiah-smith-new-projection-return-chances/"
     },
     {
-      "title": "Chai Ki Dukaan Par Itni Bheed Kyun? | Marketing Mix 4Ps Simple Me Ek Chai Dukaan Se Samjho |",
-      "summary": "Chai Ki Dukaan Par Itni Bheed Kyun? | Marketing Mix 4Ps Simple Me Ek Chai Dukaan Se Samjho |youtube.com",
-      "source": "YouTube",
-      "date": "Dec 31, 2026",
+      "title": "Oil regulator proposes separate bourse for fuel oil, naphtha, bitumen, pet coke and base oils",
+      "summary": "The move follows an August 17 proposal from the Indian Gas Exchange (IGX) seeking approval to trade petroleum and petroleum products on its platform",
+      "source": "BusinessLine",
+      "date": "Jan 1, 2027",
+      "image": "blog-images/news_7.jpg",
+      "category": "Industry News",
+      "emoji": "📰",
+      "url": "https://www.thehindubusinessline.com/markets/commodities/oil-regulator-proposes-separate-bourse-for-fuel-oil-naphtha-bitumen-pet-coke-and-base-oils/article71878966.ece"
+    },
+    {
+      "title": "What is the safest rat poison for wildlife?",
+      "summary": "What is the Safest Rat Poison for Wildlife? The safest rat poison for wildlife is generally considered to be those based on vitamin D3 formulations, as they present a lower risk of secondary poisoning",
+      "source": "Lifesciencesworld.com",
+      "date": "Jan 1, 2027",
       "image": null,
       "category": "Industry News",
       "emoji": "📰",
-      "url": "https://www.youtube.com/supported_browsers?next_url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DDzp5RMgWqVU"
-    },
-    {
-      "title": "From Google to Samsung: Tracking cyberattacks, web outages",
-      "summary": "Industries from banking to energy, health, and cloud computing have been affected, with some essential systems going down without being attacked",
-      "source": "Bloomberg",
-      "date": "Dec 31, 2026",
-      "image": "blog-images/news_8.jpg",
-      "category": "Industry News",
-      "emoji": "📰",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/from-origin-to-sainsbury-s-tracking-cyberattacks-and-outages"
+      "url": "https://www.lifesciencesworld.com/what-is-the-safest-rat-poison-for-wildlife/"
     }
   ],
   "jobs": [
